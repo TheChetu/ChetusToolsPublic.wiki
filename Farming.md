@@ -23,7 +23,7 @@
     * Sap
     * Sulfur
 
-### ** CT Super Fertilizer**
+### **CT Super Fertilizer**
 * Crafts in the Spoil and Crafter in half the time as base game fertilizer.
 * Two crafting methods:
     * Method 1: 4 Feces, 5 Spoiled Meat, 100 Thatch
