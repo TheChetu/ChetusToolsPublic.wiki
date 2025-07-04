@@ -1,0 +1,57 @@
+CT Spoil and Crafter
+* A structure that is used to craft all mod items.
+* Can also craft Cementing Paste for half the cost and at a greater speed.
+* Quickly spoils any meat you place in it:
+    * 1:1 Raw Meats -> Spoil Meat
+    * 1:3 for Raw Prime Meats -> Spoiled Meat
+* Converts organic polymer to polymer at a 2:1 rate (2 organic polymer to 1 polymer)
+* Creates CT Super Fertilizer with two methods:
+    * Method 1: 4 Feces, 5 Spoiled Meat, 100 Thatch
+    * Method 2:  2 Fertilizer and 3 Spoiled Meat
+* Can be used to craft the seeds for growing your resource plants from the mod
+* Can convert metal ingots, crystal, polymer, and oil to Element. 
+    * The default cost is high for balancing reasons.
+
+CT Greenhouse Metal Structures
+* A complete set of Greenhouse structures using the normal assets but changed to match the default metal durability (metal instead of stone strength) and health.
+
+CT Magic Water Mushroom
+* A giant mushroom which functions as a water source and can be placed anywhere for your crops and drinking/tap needs.
+
+CT Capture Ball Storage
+* A vault for your Capture Balls only, empty or filled.
+* Indestructible (except for being destroyed by the wheel, of course). 
+* Default storage space 10 (so not overpowered in PvP) but can be configured via ini settings between 5 and 30000.
+
+CT Bee Hive
+* Create your own Bee Hive to generate honey in your base.
+* Requires rare flowers.
+* Default consumption is 3 minutes per rare flower.
+* Generates 3 honey every 3 minutes to average out at 1 per minute. 
+    * This can be configured to generate faster or slower via the ini settings.
+
+Beer Barrel
+* Improved Beer Barrel, has more slots and doubles the default crafting speed. 
+* Crafting speed can be further increased via ini settings.
+
+CT Tek Generator
+* Modified Tek Generator which does not take element to craft and uses oil to generate power.
+* Default consumption speed is 1 oil per 30 minutes.
+
+CT Freezer
+* A better refrigerator!
+* Extends the spoil time of everything by 10x more than the normal fridge.
+* Should work on everything that can spoil, including nameless venom and wyvern milk. 
+* Same durability as metal structures.
+* Has 2000 slots.
+
+CT Charcoal Maker
+* A box that converts your wood to charcoal very quickly.
+
+CT Large Crop Plot
+* Highly improved Crop Plot
+* Has more slots
+* Up to 700% Greenhouse Effect.
+* 1/4th the size of a large crop plot.
+* Snaps to foundations so 4 can fit on a single foundation.
+* Stackable.
