@@ -1,9 +1,9 @@
-**CT Bonus Hatchet **
+** CT Bonus Hatchet **
 * 100% of normal damage (default) 
 * 250% higher harvesting than a base game hatchet 
 * Configurable damage
 
-**CT Bonus Pick **
+** CT Bonus Pick **
 * 62.5% lower damage (default) than a base game pick
 * 250% higher harvesting than a base game pick
 * Has a chance to get various rare resources when hitting metal/rich metal nodes
@@ -15,7 +15,7 @@
 * Chances for bonus resources range from 0.1-5% depending on the general rarity of the resource.
 * Configurable damage. 
  
-**CT Bonus Sickle **
+** CT Bonus Sickle **
 * 126% higher damage (default) than a base game sickle
 * 250% higher harvesting than a base game sickle 
 * Behaves like a hatchet when harvesting non-plants, i.e., rocks and trees 
