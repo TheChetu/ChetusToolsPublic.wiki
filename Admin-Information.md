@@ -562,7 +562,7 @@ Add the following section to your GameUserSettings.ini the values shown are the 
 - Super Taming Food is disabled by default but enabled by "SuperTamingAllowed=true", instantly tames dinos (craftable clone of Super Test Meat).
  
  
-```javascript
+```
 [ChetusTools] 
 BonusHatchetDamage=40 
 BonusSickleDamage=63 
@@ -600,9 +600,4 @@ FlightPVP=false
 FlightTime=60.00
 GCMTime=180.00
 SuperTamingAllowed=false
-
-```
-
-```javascript
- 
 ```
