@@ -1,9 +1,9 @@
-**CT Bonus Hatchet**
+### **CT Bonus Hatchet**
 * 100% of normal damage (default) 
 * 250% higher harvesting than a base game hatchet 
 * Configurable damage
 
-**CT Bonus Pick**
+### **CT Bonus Pick**
 * 62.5% lower damage (default) than a base game pick
 * 250% higher harvesting than a base game pick
 * Has a chance to get various rare resources when hitting metal/rich metal nodes
@@ -15,7 +15,7 @@
 * Chances for bonus resources range from 0.1-5% depending on the general rarity of the resource.
 * Configurable damage. 
  
-**CT Bonus Sickle**
+### **CT Bonus Sickle**
 * 126% higher damage (default) than a base game sickle
 * 250% higher harvesting than a base game sickle 
 * Behaves like a hatchet when harvesting non-plants, i.e., rocks and trees 
@@ -32,14 +32,14 @@
 * Chances for bonus resources range from 1-5% depending on the general rarity of the resource
 * Configurable damage 
 
-**CT Bola**
+### **CT Bola**
 * A reusable bola that also works on large creatures like a chain bola. 
 
-**CT Tranq Bola**
+### **CT Tranq Bola**
 * A reusable bola that also works on large creatures like a chain bola
 * Applies initial torpor and torpor over time (configurable amount)
 
-**CT Capture Ball** 
+### **CT Capture Ball** 
 * A Cryopod but enhanced!
 * Lower capture time than Cryopods
 * No durability/timer
@@ -48,16 +48,16 @@
 * No cooldown
 * No cryo nerf
 
-**CT Pick Up Tool**
+### **CT Pick Up Tool**
 * Can be used in a dino's inventory to allow them to be picked up/shouldered through the radial wheel or button on the dino inventory screen
 * Does not need to remain in their inventory
 
-**CT Level Up Counter**
+### **CT Level Up Counter**
 * Can be used in a dino's inventory to track how many level-ups you have put into a specific stat. 
 * This will make it so when you apply a level-up to a stat it will report via notification how many points you have put into that stat in total.
 * From the original [Gaia mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2745607600).
 
-**CT Tranq Arrows**
+### **CT Tranq Arrows**
 * Tranquilizer arrows in stronger variants: 
     * 2x
     * 4x
@@ -72,5 +72,5 @@
     * This means a 4x arrow will return a 2x arrow if it did not break, a 100x arrow will return a 50x arrow if it did not break, etc.
 * Can be used in the bow, crossbow, or compound bow.
 
-**CT Infinite Sprayer**
+### **CT Infinite Sprayer**
 * A spray painter that does not run out of color. Just apply and go to town!
