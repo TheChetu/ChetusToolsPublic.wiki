@@ -1,148 +1,152 @@
 # Spawn Codes
 
-## Ascension Items
-### Generic Unlocks
+## Ascension Items 
+### Generic Unlocks 
 **All Explorer Note Unlock** -- Will not persist through death/restart. Use the levels before doing those actions because the levels will stay. 
-cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_AllNotes.PrimalItem_Ascender_AllNotes" 1 1 0
-**Chibi Levels (+1 per use)**
-cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_Chibi.PrimalItem_Ascender_Chibi'" 1 1 0
-**Give Explorer Notes** -- ***WARNING*** This will manually unlock all explorer notes, likely leading to the game crashing.
-cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_Notes0.PrimalItem_Ascender_Notes0" 1 1 0
-### Island Ascension Unlocks
-cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_OverseerAlpha.PrimalItem_Ascender_OverseerAlpha" 1 1 0
-cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_OverseerBeta.PrimalItem_Ascender_OverseerBeta" 1 1 0
-cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_OverseerGamma.PrimalItem_Ascender_OverseerGamma" 1 1 0
-
-### Aberration Ascension Unlocks 
-cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_RockwellAlpha.PrimalItem_Ascender_RockwellAlpha" 1 1 0
-cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_RockwellBeta.PrimalItem_Ascender_RockwellBeta" 1 1 0
-cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_RockwellGamma.PrimalItem_Ascender_RockwellGamma" 1 1 0
-
-### Genesis 1 Ascension Unlocks
-cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_VRMainBossAlpha.PrimalItem_Ascender_VRMainBossAlpha" 1 1 0
-cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_VRMainBossBeta.PrimalItem_Ascender_VRMainBossBeta" 1 1 0
-cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_VRMainBossGamma.PrimalItem_Ascender_VRMainBossGamma" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_AllNotes.PrimalItem_Ascender_AllNotes" 1 1 0 `
  
-### Genesis 2 Ascension Unlocks
-cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_Rockwell_Gen2Alpha.PrimalItem_Ascender_Rockwell_Gen2Alpha" 1 1 0
-cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_Rockwell_Gen2Beta.PrimalItem_Ascender_Rockwell_Gen2Beta" 1 1 0
-cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_Rockwell_Gen2Gamma.PrimalItem_Ascender_Rockwell_Gen2Gamma" 1 1 0
+**Chibi Levels (+1 per use)** 
+* `cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_Chibi.PrimalItem_Ascender_Chibi'" 1 1 0 `
+ 
+**Give Explorer Notes** -- ***WARNING*** This will manually unlock all explorer notes, likely leading to the game crashing. 
+* `cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_Notes0.PrimalItem_Ascender_Notes0" 1 1 0 `
+ 
+### Island Ascension Unlocks 
+* `cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_OverseerAlpha.PrimalItem_Ascender_OverseerAlpha" 1 1 0 `
+* `cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_OverseerBeta.PrimalItem_Ascender_OverseerBeta" 1 1 0 `
+* `cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_OverseerGamma.PrimalItem_Ascender_OverseerGamma" 1 1 0 `
+ 
+### Aberration Ascension Unlocks 
+* `cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_RockwellAlpha.PrimalItem_Ascender_RockwellAlpha" 1 1 0 `
+* `cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_RockwellBeta.PrimalItem_Ascender_RockwellBeta" 1 1 0 `
+* `cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_RockwellGamma.PrimalItem_Ascender_RockwellGamma" 1 1 0 `
 
+### Genesis 1 Ascension Unlocks 
+* `cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_VRMainBossAlpha.PrimalItem_Ascender_VRMainBossAlpha" 1 1 0 `
+* `cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_VRMainBossBeta.PrimalItem_Ascender_VRMainBossBeta" 1 1 0 `
+* `cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_VRMainBossGamma.PrimalItem_Ascender_VRMainBossGamma" 1 1 0 `
+ 
+### Genesis 2 Ascension Unlocks 
+* `cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_Rockwell_Gen2Alpha.PrimalItem_Ascender_Rockwell_Gen2Alpha" 1 1 0 `
+* `cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_Rockwell_Gen2Beta.PrimalItem_Ascender_Rockwell_Gen2Beta" 1 1 0 `
+* `cheat giveitem "/ChetusTools/Core/Items/Ascension/PrimalItem_Ascender_Rockwell_Gen2Gamma.PrimalItem_Ascender_Rockwell_Gen2Gamma" 1 1 0 `
+ 
 ## Potions/Elixirs
 ### XP Potions
-**Small XP Potion**
-cheat giveitem "/ChetusTools/Core/Items/Potions/XP/Small/PrimalItemConsumable_XPElixirSmall_TheChetu.PrimalItemConsumable_XPElixirSmall_TheChetu" 1 1 0
+**Small XP Potion** 
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/XP/Small/PrimalItemConsumable_XPElixirSmall_TheChetu.PrimalItemConsumable_XPElixirSmall_TheChetu" 1 1 0 `
 
-**2x XP Potion**
-cheat giveitem "/ChetusTools/Core/Items/Potions/XP/Small/PrimalItemConsumable_XPElixir2x_TheChetu.PrimalItemConsumable_XPElixir2x_TheChetu" 1 1 0
+**2x XP Potion** 
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/XP/Small/PrimalItemConsumable_XPElixir2x_TheChetu.PrimalItemConsumable_XPElixir2x_TheChetu" 1 1 0 `
 
-**Medium XP Potion**
-cheat giveitem "/ChetusTools/Core/Items/Potions/XP/Medium/PrimalItemConsumable_XPElixirMed_TheChetu.PrimalItemConsumable_XPElixirMed_TheChetu" 1 1 0
+**Medium XP Potion** 
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/XP/Medium/PrimalItemConsumable_XPElixirMed_TheChetu.PrimalItemConsumable_XPElixirMed_TheChetu" 1 1 0 `
 
-**3x XP Potion**
-cheat giveitem "/ChetusTools/Core/Items/Potions/XP/Medium/PrimalItemConsumable_XPElixir3x_TheChetu.PrimalItemConsumable_XPElixir3x_TheChetu" 1 1 0
+**3x XP Potion** 
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/XP/Medium/PrimalItemConsumable_XPElixir3x_TheChetu.PrimalItemConsumable_XPElixir3x_TheChetu" 1 1 0 `
 
-**Large XP Potion**
-cheat giveitem "/ChetusTools/Core/Items/Potions/XP/Large/PrimalItemConsumable_XPElixirLarge_TheChetu.PrimalItemConsumable_XPElixirLarge_TheChetu" 1 1 0
+**Large XP Potion** 
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/XP/Large/PrimalItemConsumable_XPElixirLarge_TheChetu.PrimalItemConsumable_XPElixirLarge_TheChetu" 1 1 0 
+`
 
-**5x XP Potion**
-cheat giveitem "/ChetusTools/Core/Items/Potions/XP/Large/PrimalItemConsumable_XPElixir5x_TheChetu.PrimalItemConsumable_XPElixir5x_TheChetu" 1 1 0
+**5x XP Potion** 
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/XP/Large/PrimalItemConsumable_XPElixir5x_TheChetu.PrimalItemConsumable_XPElixir5x_TheChetu" 1 1 0 `
 
-**Max XP Potion**
-cheat giveitem "/ChetusTools/Core/Items/Potions/XP/Max/PrimalItemConsumable_XPElixirMax_TheChetu.PrimalItemConsumable_XPElixirMax_TheChetu" 1 1 0
+**Max XP Potion** 
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/XP/Max/PrimalItemConsumable_XPElixirMax_TheChetu.PrimalItemConsumable_XPElixirMax_TheChetu" 1 1 0 `
 
 ### Healing Elixirs
 **Small Healing Potion**
-cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_SmallHealingElixir.PrimalItemConsumable_CT_SmallHealingElixir" 1 1 0 
-
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_SmallHealingElixir.PrimalItemConsumable_CT_SmallHealingElixir" 1 1 0 `
+ 
 **Medium Healing Potion**
-cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_MediumHealingElixir.PrimalItemConsumable_CT_MediumHealingElixir" 1 1 0 
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_MediumHealingElixir.PrimalItemConsumable_CT_MediumHealingElixir" 1 1 0 `
 
 **Large Healing Potion**
-cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_LargeHealingElixir.PrimalItemConsumable_CT_LargeHealingElixir" 1 1 0 
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_LargeHealingElixir.PrimalItemConsumable_CT_LargeHealingElixir" 1 1 0 `
 
 **Extra Large Healing Potion**
-cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_ExtraLargeHealingElixir.PrimalItemConsumable_CT_ExtraLargeHealingElixir" 1 1 0 
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_ExtraLargeHealingElixir.PrimalItemConsumable_CT_ExtraLargeHealingElixir" 1 1 0 `
 
 **Max Healing Potion**
-cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_MaxHealingElixir.PrimalItemConsumable_CT_MaxHealingElixir" 1 1 0 
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_MaxHealingElixir.PrimalItemConsumable_CT_MaxHealingElixir" 1 1 0 `
 
 ### Other Elixirs/Consumables
 **Taming Elixir**
-cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_TamingElixir.PrimalItemConsumable_CT_TamingElixir" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_TamingElixir.PrimalItemConsumable_CT_TamingElixir" 1 1 0 `
  
 **Super Food**
-cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_SuperFood.PrimalItemConsumable_CT_SuperFood" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_SuperFood.PrimalItemConsumable_CT_SuperFood" 1 1 0 `
 
 **Wake Up Elixir**
-cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_WakeUpElixir.PrimalItemConsumable_CT_WakeUpElixir" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_WakeUpElixir.PrimalItemConsumable_CT_WakeUpElixir" 1 1 0 `
 
 **Quick Mating Elixir**
-cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_QuickMatingElixir.PrimalItemConsumable_CT_QuickMatingElixir" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_QuickMatingElixir.PrimalItemConsumable_CT_QuickMatingElixir" 1 1 0 `
 
 **Quick Mating Cheat Elixir** -- Only accessible through admin commands, ignores cooldown.
-cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_QuickMatingElixir_Cheat.PrimalItemConsumable_CT_QuickMatingElixir_Cheat" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_QuickMatingElixir_Cheat.PrimalItemConsumable_CT_QuickMatingElixir_Cheat" 1 1 0 `
 
 **Engram Unlocker**
-cheat giveitem "/ChetusTools/Core/Items/Potions/EngramUnlocker/PrimalItemConsumable_CT_EngramUnlocker.PrimalItemConsumable_CT_EngramUnlocker" 1 1 0 
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/EngramUnlocker/PrimalItemConsumable_CT_EngramUnlocker.PrimalItemConsumable_CT_EngramUnlocker" 1 1 0 `
 
 **Imprinting Elixir**
-cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_ImprintingElixir.PrimalItemConsumable_CT_ImprintingElixir'" 1 1 0 
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_ImprintingElixir.PrimalItemConsumable_CT_ImprintingElixir'" 1 1 0 `
 
 **Breathing Elixir**
-cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_BreathingElixir.PrimalItemConsumable_CT_BreathingElixir" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_BreathingElixir.PrimalItemConsumable_CT_BreathingElixir" 1 1 0 `
 
 **Crafting Elixir**
-cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_CraftingElixir.PrimalItemConsumable_CT_CraftingElixir" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_CraftingElixir.PrimalItemConsumable_CT_CraftingElixir" 1 1 0 `
 
 **Dino Mind Wipe Elixir**
-cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_DinoMindWipeElixir.PrimalItemConsumable_CT_DinoMindWipeElixir" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_DinoMindWipeElixir.PrimalItemConsumable_CT_DinoMindWipeElixir" 1 1 0 `
 
 **Dino Repellant**
-cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_DinoRepellant.PrimalItemConsumable_CT_DinoRepellant" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_DinoRepellant.PrimalItemConsumable_CT_DinoRepellant" 1 1 0 `
 
 **Gender Change Elixir**
-cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_GenderChangeElixir.PrimalItemConsumable_CT_GenderChangeElixir" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_GenderChangeElixir.PrimalItemConsumable_CT_GenderChangeElixir" 1 1 0 `
 
 **Mutagen Elixir**
-cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumableGeneric_CT_Mutagen_Elixir.PrimalItemConsumableGeneric_CT_Mutagen_Elixir" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumableGeneric_CT_Mutagen_Elixir.PrimalItemConsumableGeneric_CT_Mutagen_Elixir" 1 1 0 `
 
 **Re-Imprinting Elixir**
-cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumableGeneric_CT_ReImprinting_Elixir.PrimalItemConsumableGeneric_CT_ReImprinting_Elixir" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumableGeneric_CT_ReImprinting_Elixir.PrimalItemConsumableGeneric_CT_ReImprinting_Elixir" 1 1 0 `
 
 ## Farming
 ### Seeds
 **Ammonite Bile**
-cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_Ammonite_Bile.PrimalItemConsumable_CT_Seed_Ammonite_Bile" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_Ammonite_Bile.PrimalItemConsumable_CT_Seed_Ammonite_Bile" 1 1 0 `
 
 **Angler Gel**
-cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_AnglerGel.PrimalItemConsumable_CT_Seed_AnglerGel" 1 1 0 
+* `cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_AnglerGel.PrimalItemConsumable_CT_Seed_AnglerGel" 1 1 0 `
 
 **Bio Toxin**
-cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_BioToxin.PrimalItemConsumable_CT_Seed_BioToxin" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_BioToxin.PrimalItemConsumable_CT_Seed_BioToxin" 1 1 0 `
 
 **Cactus Sap**
 
 **Crystal**
-cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_Crystal.PrimalItemConsumable_CT_Seed_Crystal" 1 1 0 
+* `cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_Crystal.PrimalItemConsumable_CT_Seed_Crystal" 1 1 0 `
 
 **Leech Blood**
-cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_Leech_Blood.PrimalItemConsumable_CT_Seed_Leech_Blood" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_Leech_Blood.PrimalItemConsumable_CT_Seed_Leech_Blood" 1 1 0 `
 
 **Oil**
-cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_Oil.PrimalItemConsumable_CT_Seed_Oil" 1 1 0 
+* `cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_Oil.PrimalItemConsumable_CT_Seed_Oil" 1 1 0 `
 
 **Organic Polymer**
-cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_Organic_Polymer.PrimalItemConsumable_CT_Seed_Organic_Polymer" 1 1 0 
+* `cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_Organic_Polymer.PrimalItemConsumable_CT_Seed_Organic_Polymer" 1 1 0 `
 
 **Pearls (Silica and Black)**
-cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_Pearls.PrimalItemConsumable_CT_Seed_Pearls" 1 1 0 
+* `cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_Pearls.PrimalItemConsumable_CT_Seed_Pearls" 1 1 0 `
 
 **Rare Flower**
-cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_RareFlower.PrimalItemConsumable_CT_Seed_RareFlower" 1 1 0 
+* `cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_RareFlower.PrimalItemConsumable_CT_Seed_RareFlower" 1 1 0 `
 
 **Rare Mushroom**
-cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_RareMushroom.PrimalItemConsumable_CT_Seed_RareMushroom" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_RareMushroom.PrimalItemConsumable_CT_Seed_RareMushroom" 1 1 0 `
 
 **Sap**
 
@@ -150,99 +154,100 @@ cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_RareM
 
 ### Fertilizer
 **CT Super Fertilizer**
-cheat giveitem "/ChetusTools/Core/Structures/CTSpoilandCraft/Spoils/PrimalItemConsumable_CT_Super_Fertilizer.PrimalItemConsumable_CT_Super_Fertilizer" 1 1 0 
+* `cheat giveitem "/ChetusTools/Core/Structures/CTSpoilandCraft/Spoils/PrimalItemConsumable_CT_Super_Fertilizer.PrimalItemConsumable_CT_Super_Fertilizer" 1 1 0 `
 
 ### Farming Structures
 **CT Large Crop Plot**
 
 **CT Bee Hive**
-cheat giveitem "/ChetusTools/Core/Structures/CTBeeHive/PrimalItemStructure_CT_BeeHive.PrimalItemStructure_CT_BeeHive" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Structures/CTBeeHive/PrimalItemStructure_CT_BeeHive.PrimalItemStructure_CT_BeeHive" 1 1 0 `
 
-##Structures
+## Structures
 **CT Spoil and Crafter**
-cheat giveitem "/ChetusTools/Core/Structures/CTSpoilandCraft/PrimalItemStructure_SpoilandCrafter_TheChetu.PrimalItemStructure_SpoilandCrafter_TheChetu" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Structures/CTSpoilandCraft/PrimalItemStructure_SpoilandCrafter_TheChetu.PrimalItemStructure_SpoilandCrafter_TheChetu" 1 1 0 `
 
 **CT Capture Ball Storage**
-cheat giveitem "/ChetusTools/Core/Structures/CTCaptureBallStorage/PrimalItemStructure_CT_CaptureBall_Storage.PrimalItemStructure_CT_CaptureBall_Storage" 1 1 0 
+* `cheat giveitem "/ChetusTools/Core/Structures/CTCaptureBallStorage/PrimalItemStructure_CT_CaptureBall_Storage.PrimalItemStructure_CT_CaptureBall_Storage" 1 1 0 `
 
 **CT Bee Hive**
-cheat giveitem "/ChetusTools/Core/Structures/CTBeeHive/PrimalItemStructure_CT_BeeHive.PrimalItemStructure_CT_BeeHive" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Structures/CTBeeHive/PrimalItemStructure_CT_BeeHive.PrimalItemStructure_CT_BeeHive" 1 1 0 `
 
 **CT Beer Barrel**
-cheat giveitem "/ChetusTools/Core/Structures/CTBeerBarrel/PrimalItemStructure_CT_BeerBarrel.PrimalItemStructure_CT_BeerBarrel" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Structures/CTBeerBarrel/PrimalItemStructure_CT_BeerBarrel.PrimalItemStructure_CT_BeerBarrel" 1 1 0 `
 
 ### Greenhouse Structures
 **CT Greenhouse Ceiling**
-cheat giveitem "/ChetusTools/Core/Structures/CTGreenhouseMetal/PrimalItemStructure_CT_GreenhouseCeiling.PrimalItemStructure_CT_GreenhouseCeiling" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Structures/CTGreenhouseMetal/PrimalItemStructure_CT_GreenhouseCeiling.PrimalItemStructure_CT_GreenhouseCeiling" 1 1 0 `
 
 **CT Greenhouse Door**
-cheat giveitem "/ChetusTools/Core/Structures/CTGreenhouseMetal/PrimalItemStructure_CT_GreenhouseDoor.PrimalItemStructure_CT_GreenhouseDoor" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Structures/CTGreenhouseMetal/PrimalItemStructure_CT_GreenhouseDoor.PrimalItemStructure_CT_GreenhouseDoor" 1 1 0 `
 
 **CT Greenhouse Roof**
-cheat giveitem "/ChetusTools/Core/Structures/CTGreenhouseMetal/PrimalItemStructure_CT_GreenhouseRoof.PrimalItemStructure_CT_GreenhouseRoof" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Structures/CTGreenhouseMetal/PrimalItemStructure_CT_GreenhouseRoof.PrimalItemStructure_CT_GreenhouseRoof" 1 1 0 `
 
 **CT Greenhouse Wall**
-cheat giveitem "/ChetusTools/Core/Structures/CTGreenhouseMetal/PrimalItemStructure_CT_GreenhouseWall.PrimalItemStructure_CT_GreenhouseWall" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Structures/CTGreenhouseMetal/PrimalItemStructure_CT_GreenhouseWall.PrimalItemStructure_CT_GreenhouseWall" 1 1 0 `
 
 **CT Greenhouse Sloped Wall**
-cheat giveitem "/ChetusTools/Core/Structures/CTGreenhouseMetal/PrimalItemStructure_CT_GreenhouseWall_Sloped_Left.PrimalItemStructure_CT_GreenhouseWall_Sloped_Left" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Structures/CTGreenhouseMetal/PrimalItemStructure_CT_GreenhouseWall_Sloped_Left.PrimalItemStructure_CT_GreenhouseWall_Sloped_Left" 1 1 0 `
 
 **CT Magic Water Mushroom**
-cheat giveitem "/ChetusTools/Core/Structures/CTMushroomWaterTree/PrimalItemStructure_CT_MagicWaterMushroom.PrimalItemStructure_CT_MagicWaterMushroom" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Structures/CTMushroomWaterTree/PrimalItemStructure_CT_MagicWaterMushroom.PrimalItemStructure_CT_MagicWaterMushroom" 1 1 0 `
 
 ## Tools
 **CT Bola**
-cheat giveitem "/ChetusTools/Core/Items/Tools/Bola/PrimalItem_WeaponChetuBola.PrimalItem_WeaponChetuBola' 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Tools/Bola/PrimalItem_WeaponChetuBola.PrimalItem_WeaponChetuBola' 1 1 0 `
 
 **CT Tranq Bola**
-cheat giveitem "/ChetusTools/Core/Items/Tools/TranqBola/PrimalItem_WeaponChetuTranqBola.PrimalItem_WeaponChetuTranqBola" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Tools/TranqBola/PrimalItem_WeaponChetuTranqBola.PrimalItem_WeaponChetuTranqBola" 1 1 0 `
 
 **CT Bonus Hatchet**
-cheat giveitem "/ChetusTools/Core/Items/Tools/Hatchet/PrimalItem_WeaponBonusHatchet_TheChetu.PrimalItem_WeaponBonusHatchet_TheChetu" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Tools/Hatchet/PrimalItem_WeaponBonusHatchet_TheChetu.PrimalItem_WeaponBonusHatchet_TheChetu" 1 1 0 `
 
 **CT Bonus Pick**
-cheat giveitem "/ChetusTools/Core/Items/Tools/Pick/PrimalItem_WeaponBonusMetalPick_TheChetu.PrimalItem_WeaponBonusMetalPick_TheChetu" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Tools/Pick/PrimalItem_WeaponBonusMetalPick_TheChetu.PrimalItem_WeaponBonusMetalPick_TheChetu" 1 1 0 `
 
 **CT Bonus Sickle**
-cheat giveitem "/ChetusTools/Core/Items/Tools/Sickle/PrimalItem_WeaponBonusSickle_TheChetu.PrimalItem_WeaponBonusSickle_TheChetu" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Tools/Sickle/PrimalItem_WeaponBonusSickle_TheChetu.PrimalItem_WeaponBonusSickle_TheChetu" 1 1 0 `
 
 **CT Capture Ball**
-cheat giveitem "/ChetusTools/Core/Items/Tools/CaptureBall/PrimalItem_CT_WeaponEmptyCaptureBall.PrimalItem_CT_WeaponEmptyCaptureBall" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Tools/CaptureBall/PrimalItem_CT_WeaponEmptyCaptureBall.PrimalItem_CT_WeaponEmptyCaptureBall" 1 1 0 `
 
 **CT Level Up Counter**
-cheat giveitem "/ChetusTools/Core/Items/Tools/LevelUpCounter/PrimalItemConsumable_CT_LvlUpCounter.PrimalItemConsumable_LvlUpCounter" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Tools/LevelUpCounter/PrimalItemConsumable_CT_LvlUpCounter.PrimalItemConsumable_LvlUpCounter" 1 1 0 `
 
 **CT Pickup Relic**
-cheat giveitem "/ChetusTools/Core/Items/Tools/Pickup/PrimalItemWeapon_CTPickup.PrimalItemWeapon_CTPickup" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Tools/Pickup/PrimalItemWeapon_CTPickup.PrimalItemWeapon_CTPickup" 1 1 0 `
  
 ## Resources
 ### Berries
 **Blackberry**
-cheat giveitem "/ChetusTools/Core/Resources/PrimalItemConsumable_Berry_Blackberry.PrimalItemConsumable_Berry_Blackberry" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Resources/PrimalItemConsumable_Berry_Blackberry.PrimalItemConsumable_Berry_Blackberry" 1 1 0 `
+
 **Blueberry**
-cheat giveitem "/ChetusTools/Core/Resources/PrimalItemConsumable_Berry_Blueberry.PrimalItemConsumable_Berry_Blueberry" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Resources/PrimalItemConsumable_Berry_Blueberry.PrimalItemConsumable_Berry_Blueberry" 1 1 0 `
+
 **Raspberry**
-cheat giveitem "/ChetusTools/Core/Resources/PrimalItemConsumable_Berry_Raspberry.PrimalItemConsumable_Berry_Raspberry" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Resources/PrimalItemConsumable_Berry_Raspberry.PrimalItemConsumable_Berry_Raspberry" 1 1 0 `
 
 ### Kibble Paste
-cheat giveitem "/ChetusTools/Core/Resources/PrimalItemConsumable_CT_KibblePaste.PrimalItemConsumable_CT_KibblePaste" 1 1 0
-
+* `cheat giveitem "/ChetusTools/Core/Resources/PrimalItemConsumable_CT_KibblePaste.PrimalItemConsumable_CT_KibblePaste" 1 1 0 `
 
 ## Tranq Arrows
 **CT 100x Tranq Arrow**
-cheat giveitem "/ChetusTools/Core/Items/Tranqs/100x/PrimalItemAmmo_CT_ArrowTranq100x.PrimalItemAmmo_CT_ArrowTranq100x" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Tranqs/100x/PrimalItemAmmo_CT_ArrowTranq100x.PrimalItemAmmo_CT_ArrowTranq100x" 1 1 0 `
 
 **CT 50x Tranq Arrow**
-cheat giveitem "/ChetusTools/Core/Items/Tranqs/50x/PrimalItemAmmo_CT_ArrowTranq50x.PrimalItemAmmo_CT_ArrowTranq50x" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Tranqs/50x/PrimalItemAmmo_CT_ArrowTranq50x.PrimalItemAmmo_CT_ArrowTranq50x" 1 1 0 `
 
 **CT 20x Tranq Arrow**
-cheat giveitem "/ChetusTools/Core/Items/Tranqs/20x/PrimalItemAmmo_CT_ArrowTranq20x.PrimalItemAmmo_CT_ArrowTranq20x" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Tranqs/20x/PrimalItemAmmo_CT_ArrowTranq20x.PrimalItemAmmo_CT_ArrowTranq20x" 1 1 0 `
 
 **CT 10x Tranq Arrow**
-cheat giveitem "/ChetusTools/Core/Items/Tranqs/10x/PrimalItemAmmo_CT_ArrowTranq10x.PrimalItemAmmo_CT_ArrowTranq10x" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Tranqs/10x/PrimalItemAmmo_CT_ArrowTranq10x.PrimalItemAmmo_CT_ArrowTranq10x" 1 1 0 `
 
 **CT 4x Tranq Arrow**
-cheat giveitem "/ChetusTools/Core/Items/Tranqs/4x/PrimalItemAmmo_CT_ArrowTranq4x.PrimalItemAmmo_CT_ArrowTranq4x" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Tranqs/4x/PrimalItemAmmo_CT_ArrowTranq4x.PrimalItemAmmo_CT_ArrowTranq4x" 1 1 0 `
 
 **CT 2x Tranq Arrow**
-cheat giveitem "/ChetusTools/Core/Items/Tranqs/2x/PrimalItemAmmo_CT_ArrowTranq2x.PrimalItemAmmo_CT_ArrowTranq2x" 1 1 0
+* `cheat giveitem "/ChetusTools/Core/Items/Tranqs/2x/PrimalItemAmmo_CT_ArrowTranq2x.PrimalItemAmmo_CT_ArrowTranq2x" 1 1 0 `
