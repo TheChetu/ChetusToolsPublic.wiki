@@ -1,4 +1,4 @@
-**CT Large Crop Plot**
+### **CT Large Crop Plot**
     * Highly improved Crop Plot
     * Has more slots
     * Up to 700% Greenhouse Effect.
@@ -7,7 +7,7 @@
     * Stackable.
 
 
-**Seeds**
+### **Seeds**
 * Craftable seeds which can "grow" your resources in a crop plot!
 * Current list of seeds:
     * Ammonite Bile
@@ -23,7 +23,7 @@
     * Sap
     * Sulfur
 
-** CT Super Fertilizer**
+### ** CT Super Fertilizer**
 * Crafts in the Spoil and Crafter in half the time as base game fertilizer.
 * Two crafting methods:
     * Method 1: 4 Feces, 5 Spoiled Meat, 100 Thatch
