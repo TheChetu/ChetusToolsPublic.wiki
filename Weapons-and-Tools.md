@@ -71,3 +71,6 @@
 * These have a 50% chance to break vs the base game tranquilizer arrows of 10% but return one step down instead of just stone arrows
     * This means a 4x arrow will return a 2x arrow if it did not break, a 100x arrow will return a 50x arrow if it did not break, etc.
 * Can be used in the bow, crossbow, or compound bow.
+
+**CT Infinite Sprayer**
+* A spray painter that does not run out of color. Just apply and go to town!
