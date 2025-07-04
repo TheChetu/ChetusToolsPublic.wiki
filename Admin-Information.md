@@ -337,7 +337,7 @@
 
 **Quick Mating Cheat Elixir** -- Only accessible through admin commands, ignores cooldown. 
 * `cheat gfi QuickMatingElixir_Cheat 1 1 0 `
- 
+
 **Engram Unlocker** 
 * `cheat gfi EngramUnlocker 1 1 0 `
 
@@ -355,7 +355,7 @@
 
 **Dino Repellant** 
 * `cheat gfi DinoRepellant 1 1 0 `
- 
+
 **Gender Change Elixir** 
 * `cheat gfi GenderChangeElixir 1 1 0 `
 
@@ -424,7 +424,7 @@
 * `cheat gfi CT_GreenhouseRoof 1 1 0 `
 
 **CT Greenhouse Wall** 
-cheat gfi CT_GreenhouseWall 1 1 0
+* `cheat gfi CT_GreenhouseWall 1 1 0 `
 
 **CT Greenhouse Sloped Wall** 
 * `cheat gfi CT_GreenhouseWall_Sloped_Left 1 1 0 `
