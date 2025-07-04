@@ -1,0 +1,122 @@
+# Current Version
+## Version 43 -- 2025/07/01
+- Cactus Seed Engram level changed to level 15.
+- Reduced Sulfur Plant Size by 90%.
+- Removed meshes for blueberry, blackberry, and raspberry plants. Replaced with base game mesh. Reduces mod bloat and fixes the colorization issues.
+- Fixed Typo in Mating Elixirs description.
+- Fixed Capture Ball Description when filled.
+- Added CT Standing Torch. Stronger Standing Torch that requires no fuel.
+- WIP Enabled Wireless Crafting in Spoil and Crafter (not functioning yet).
+- WIP Enabled Freezer to provide a source for Wireless Crafting (not functioning yet).
+- Added Infinite Spray Painter. Apply a color and go to town! Never runs out of coloring.
+- Changed some folder definitions around to consolidate some things for Folder View.
+- Fixed the deployment of old dinos. These were broken due to data corruption across ASA versions. Implemented a workaround. New captures do not have this issue. If you run into a dino that will not deploy without a specific reason, please let me know so I can fix it if possible.
+
+# Previous Versions
+## Version 42 -- 2025/06/28
+- Change Cactus Plant to a cactus model and enabled.
+- Cactus seed can be crafted with Cactus Sap or Sap.
+- Sulfur seed added.
+- Added new craft to convert poop into Sulfur.
+- Added new craft to convert Cactus Sap into Sap.
+- Added DLC check to Capture Ball.
+- Add support for pets, gear, and hats to Capture Ball storage to bring it in line with Cryopods.
+- Fix for Pick Up Relic and Capture Ball Functionality, including Therizinosaur and Moschops Harvesting Levels.
+  - Old dinos cannot deploy yet.
+
+## Version 39 -- 2024/04/24
+- Super Taming Food Release
+- Superior Kibble Fix
+
+## Version 37 -- 2023/12/22
+- Removed auto crafting from kibble
+
+## Version 36 -- 2023/12/07
+- Engram Reset - In case you don't want to use the engram unlocker on your playthrough/server this is a mini-mindwipe that only resets your engrams and just costs 50 berries by default.
+- Flight Elixir - By default works only on PvE servers but has an ini option to work on PvP servers also, gives you flight for a configurable amount of time via ini options, 60 seconds by default.
+- GCM Elixir - By default is disabled. Needs to be enabled to work via ini settings, further needs to be enabled for PvP servers just in case. Configurable amount of time via ini options, 3 minutes by default.
+- Custom Resource Berries (blackberries, blueberries, and raspberries) used in crafting elixirs, can be gathered by the CT Sickle or grown in crop plots with a crafted seed.
+- Includes the CT Crop Plot, Baby Mutating Elixir, and CT Egg Incubator from the previous version for Crossplay.
+- Kibble Paste and Kibble Recipes - Uses dino eggs to create Kibble Paste and can create Kibble from the paste and the custom berries. Cost depends on the tier of kibble.
+
+## Version 35 -- 2023/11/28
+- Added CT Crop Plot, 25% the size of a large crop plot but can crop large crops so it can fit 4 in a single foundation. Produces double the maximum fruits and has increased greenhouse effect.
+- Added Egg Incubator with 30 slots.
+- Added Baby Mutating Elixir, which causes parents to give birth to mutated babies.
+- Removed custom tranq arrow textures to reduce size. Recolored instead.
+
+## Version 34 - 2023/11/28
+- Add baby mutating elixir - in-testing.
+
+## Version 30 - 2023/11/24
+- New Structures!
+- Tek Generator - Costs less to make and uses oil only to provide power 30 minutes per oil at normal rates.
+- Freezer - A better refrigerator with longer spoil times, can also increase spoil time of wyvern milk, nameless venom, leech blood, etc.
+- Charcoal Maker - Converts Wood to Charcoal at fast rates!
+- Stronger tranquilizer arrows at various powers, 2x, 4x, 10x, 20x, 50x, 100x!
+- Config options for the Bonus Sickle to change the yield of berries and extra items.
+
+## Version 26 - 2023/11/17
+- Added Dino Mind Wipe Elixir, resets tamed points on dino including harvesting levels on Therizino and Moschops.
+
+## Version 25 - 2023/11/16
+- Fixed Engram unlocker functionality for Tek Engrams.
+
+## Version 24 -- 2023/11/16
+- Cleaned up icons. Added CT tags to a few things that were missing them.
+- XP Elixirs changed to craftable using variations of meat and apex drops (alpha and large dinos).
+- Element crafting recipe added, requires level 100 to learn/craft.
+- Mutagen Elixir to apply Mutagen to dino.
+
+## Version 22 -- 2023/11/14
+- Added CT Beer Barrel, increased Beer Barrel capacity to put more Water Jars and berries in to make/hold your beer. Crafting speed doubled by default and can be further increased by ini settings.
+- Fixed Imprinting Elixir infinite pooping issue.
+- Possibly fixed server crash issue with xp elixir egg laying issue on base game.
+- Added Re-Imprinting Elixir. Allows you to imprint a dino you messed up the imprint on or imprint a tamed wild dino.
+
+## Version 21 -- 2023/11/13
+- Fixed Pick Up Relic to actually pick up dinos on dedicated servers!
+- This will still show "Tracking" as the default option instead of ride when pressing E on a Pickup Enabled Dino, this appears to be a base-game limitation currently. Use the wheel to ride or pickup.
+- Added BeeHive. This will generate 3 honey every 180 seconds by default, can be increased by ini settings.
+- Added Quick Mating Elixir, use on a female dino currently on mating cooldown to instantly allow it to mate again. This has a 1 hour cooldown by default, configurable by ini settings.
+
+## Version 20 -- 2023/11/06
+- Fixed some scaling issues.
+- Cactus seed and sap-to-seed conversion disabled (set to require level 999) as it is currently not available in the game or at least not allowed on The Island.
+
+## Version 19 -- 2023/11/06
+- Added Redwood Seed and Cactus Seed.
+- Can now convert Fertilizer to Super Fertilizer (requires 2 Fertilizer and 3 Spoiled Meat).
+- Added INI options for configuring the maximum amount of fruits in the crop plot (500 is default for all).
+
+## Version 18 - 2023/11/06
+- More seeds! Now we have an Angler Gel seed, a Crystal seed, and Pearls (one craft for both silica and black pearls).
+- Added an Imprinting Elixir to use on your baby dinos to give 100% imprint quality, this will apply to the person who uses it on the dino.
+- Super fertilizer! Crafts in the Spoil and Crafter in half the time as normal fertilizer, uses spoiled meat and a little more feces and thatch but provides more than double the power of normal fertilizer!
+
+## Version 17 - 2023/11/05
+- Added Capture Ball Storage, an indestructible storage for your capture balls, just looks like a normal vault for now. Default capacity is 10, configurable through ini settings.
+- Added Healing Potions in various sizes (small, medium, large, extra large, and max).
+- Added Craftable Seeds for Organic Polymer, Oil, Rare Flowers, and Rare Mushrooms.
+
+## Version 16 - 2023/11/04
+- Added "Capture Ball" which is a Cryopod without a duration, no cryosickness/cooldown or nerf. Quicker capture time and different construction cost.
+- Added Wakeup Elixir, immediately removes all torpor from dinos.
+- Added "Super Food" which can be used on dinos to instantly give full food stat.
+- Added Engram Unlocker which can be used to unlock all available engrams, by default does not unlock Tek but there is a server option to allow Tek engrams to be unlocked also.
+
+## Version 15 - 2023/11/02
+- Added Greenhouse Metal structures, this is by no means a replacement for the old S+ Glass structures (no tinting) but they are metal versions of the Greenhouse structures.
+- Added a Magic Mushroom Tree which can be placed anywhere and provides water for your drinking and growing needs.
+
+## Version 14 - 2023/11/01
+- Fixed Cementing Paste on Spoil and Crafter.
+- Added Taming Potion (reduces food to zero and maxes torpidity on dinos when used in their inventory).
+- Fixed XP Potions not spawning from dino egg laying.
+
+## Version 6 - 2023/10/30
+- Add ascension items, XP potions (dino laying only), bola and tranq bola.
+  - No JugBugs, as the AI is missing from the base game.
+
+## Version 5 - 2023/10/30
+- Initial Public Release
