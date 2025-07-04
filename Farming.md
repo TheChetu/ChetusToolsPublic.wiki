@@ -1,10 +1,10 @@
 ### **CT Large Crop Plot**
-    * Highly improved Crop Plot
-    * Has more slots
-    * Up to 700% Greenhouse Effect.
-    * 1/4th the size of a large crop plot.
-    * Snaps to foundations so 4 can fit on a single foundation.
-    * Stackable.
+* Highly improved Crop Plot
+* Has more slots
+* Up to 700% Greenhouse Effect.
+* 1/4th the size of a large crop plot.
+* Snaps to foundations so 4 can fit on a single foundation.
+* Stackable.
 
 
 ### **Seeds**
