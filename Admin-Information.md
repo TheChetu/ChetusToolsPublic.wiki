@@ -539,3 +539,70 @@ EngramEntry_CT_TranqArrow_10x_C
 EngramEntry_CT_TranqArrow_4x_C
 EngramEntry_CT_TranqArrow_2x_C
 ```
+
+# Configurable Settings
+Add the following section to your GameUserSettings.ini the values shown are the default values, any not included in the ini will be default.
+
+- The "DisabledDinos" option is to disable pickup on specific dinos.
+- The "UnlockTek" option is to enable (true) or disable (false) the unlocking of Tek Engrams from the Engram Unlocker, default is false.
+- The "StorageMax" option will change the maximum slots in the Capture Ball Storage. The UI in the inventory does not update (will still show x/10) but the capacity does increase
+- The "MaxFruits" options will increase the maximum fruits that can be generated in a crop plot from the seeds. -- *Does not work at the moment.*
+- The "QuickMatingTime" option, in seconds, sets how often Mating can be reset with the Quick Mating Elixir. Minimum time is 10 seconds, maximum time is 10800 seconds (3 hours).
+- The "BeeHiveIntervalInSeconds" option sets how often the Bee Hive generates 3 honey, minimum time is 10 seconds, maximum time is 3600 seconds (1 hour).
+- The "BeerCraftSpeed" option is a multiplier of how quickly beer should craft, default is 1 which half the normal speed 10800 seconds (3 hours). Default game takes 6 hours for 1 beer on standard settings. Increasing this will increase the speed of the crafting, maximum 100 which would craft in 108 seconds.
+- The "SickleBerryMax" option only changes on specific settings:
+  - 0 - Half the normal setting of berry harvesting.
+  - 1 - Normal setting of berry harvesting.
+  - 2 - 2x normal setting of berry harvesting and can provide up to double the normal amount of extra resources (Angler Gel, Cementing Paste, Crop Foods, Oil, Pearls, and Sap)
+  - 5 - 5x normal setting of berry harvesting and can provide up to 5x the normal amount of extra resources.
+  - 10 - 10x normal setting of berry harvesting and can provide up to 10x the normal amount of extra resources. None of the Sickle options will affect fiber harvesting amounts at this time. 
+  - Any number not listed above will result in the normal setting.
+- The GCM options enable the GCM (Creative Mode) Elixir, disabled by default. "GCMAllowed=true" to enable. Must be further enabled for PVP servers via "GCMPVP=true". GCMTime accepts a range of time in seconds between 60 (1 minute) and 1800 (30 minutes), defaults to 3 minutes.
+- The Flight options enable the Flight Elixir on PVP servers via "FlightPVP=true". FlightTime accepts a range of time in seconds between 10 and 180 (3 minutes), defaults to 1 minute. You cannot stop the flight naturally, gives you a parachute on end time to assist your descent.
+- Super Taming Food is disabled by default but enabled by "SuperTamingAllowed=true", instantly tames dinos (craftable clone of Super Test Meat).
+ 
+ 
+```javascript
+[ChetusTools] 
+BonusHatchetDamage=40 
+BonusSickleDamage=63 
+BonusPickDamage=20 
+BolaTorporPerSecond=20 
+BolaUseInitialTorpor=true 
+BolaInitialTorpor=0.0 
+BolaOnPlayer=false 
+BolaOnTamed=false 
+LargeXPAmount=10000.0 
+MediumXPAmount=5000.0 
+SmallXPAmount=2500.0 
+DisabledDinos= 
+UnlockTek=false
+StorageMax=10
+AnglerMaxFruits=300
+CactusMaxFruits=300
+CrystalMaxFruits=300
+OilMaxFruits=300
+OrganicPolyerMaxFruits=300
+PearlsMaxFruits=300
+RareFlowerMaxFruits=300
+RareMushroomMaxFruits=300
+QuickMatingTime=3600
+BeeHiveIntervalInSeconds=180
+BeerCraftSpeed=1
+ExtraLargeHealingAmount=5000.00
+LargeHealingAmount=2500.00
+MediumHealingAmount=1000.00
+SmallHealingAmount=500.00
+SickleBerryMax=1
+GCMAllowed=false
+GCMPVP=false
+FlightPVP=false
+FlightTime=60.00
+GCMTime=180.00
+SuperTamingAllowed=false
+
+```
+
+```javascript
+ 
+```
