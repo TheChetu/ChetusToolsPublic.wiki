@@ -57,3 +57,6 @@
 * 1/4th the size of a large crop plot.
 * Snaps to foundations so 4 can fit on a single foundation.
 * Stackable.
+
+### **CT Egg Incubator**
+* An Egg Incubator with 30 slots!
