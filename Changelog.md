@@ -45,10 +45,10 @@
 - Added Baby Mutating Elixir, which causes parents to give birth to mutated babies.
 - Removed custom tranq arrow textures to reduce size. Recolored instead.
 
-## Version 34 - 2023/11/28
+## Version 34 -- 2023/11/28
 - Add baby mutating elixir - in-testing.
 
-## Version 30 - 2023/11/24
+## Version 30 -- 2023/11/24
 - New Structures!
 - Tek Generator - Costs less to make and uses oil only to provide power 30 minutes per oil at normal rates.
 - Freezer - A better refrigerator with longer spoil times, can also increase spoil time of wyvern milk, nameless venom, leech blood, etc.
@@ -56,10 +56,10 @@
 - Stronger tranquilizer arrows at various powers, 2x, 4x, 10x, 20x, 50x, 100x!
 - Config options for the Bonus Sickle to change the yield of berries and extra items.
 
-## Version 26 - 2023/11/17
+## Version 26 -- 2023/11/17
 - Added Dino Mind Wipe Elixir, resets tamed points on dino including harvesting levels on Therizino and Moschops.
 
-## Version 25 - 2023/11/16
+## Version 25 -- 2023/11/16
 - Fixed Engram unlocker functionality for Tek Engrams.
 
 ## Version 24 -- 2023/11/16
@@ -89,34 +89,34 @@
 - Can now convert Fertilizer to Super Fertilizer (requires 2 Fertilizer and 3 Spoiled Meat).
 - Added INI options for configuring the maximum amount of fruits in the crop plot (500 is default for all).
 
-## Version 18 - 2023/11/06
+## Version 18 -- 2023/11/06
 - More seeds! Now we have an Angler Gel seed, a Crystal seed, and Pearls (one craft for both silica and black pearls).
 - Added an Imprinting Elixir to use on your baby dinos to give 100% imprint quality, this will apply to the person who uses it on the dino.
 - Super fertilizer! Crafts in the Spoil and Crafter in half the time as normal fertilizer, uses spoiled meat and a little more feces and thatch but provides more than double the power of normal fertilizer!
 
-## Version 17 - 2023/11/05
+## Version 17 -- 2023/11/05
 - Added Capture Ball Storage, an indestructible storage for your capture balls, just looks like a normal vault for now. Default capacity is 10, configurable through ini settings.
 - Added Healing Potions in various sizes (small, medium, large, extra large, and max).
 - Added Craftable Seeds for Organic Polymer, Oil, Rare Flowers, and Rare Mushrooms.
 
-## Version 16 - 2023/11/04
+## Version 16 -- 2023/11/04
 - Added "Capture Ball" which is a Cryopod without a duration, no cryosickness/cooldown or nerf. Quicker capture time and different construction cost.
 - Added Wakeup Elixir, immediately removes all torpor from dinos.
 - Added "Super Food" which can be used on dinos to instantly give full food stat.
 - Added Engram Unlocker which can be used to unlock all available engrams, by default does not unlock Tek but there is a server option to allow Tek engrams to be unlocked also.
 
-## Version 15 - 2023/11/02
+## Version 15 -- 2023/11/02
 - Added Greenhouse Metal structures, this is by no means a replacement for the old S+ Glass structures (no tinting) but they are metal versions of the Greenhouse structures.
 - Added a Magic Mushroom Tree which can be placed anywhere and provides water for your drinking and growing needs.
 
-## Version 14 - 2023/11/01
+## Version 14 -- 2023/11/01
 - Fixed Cementing Paste on Spoil and Crafter.
 - Added Taming Potion (reduces food to zero and maxes torpidity on dinos when used in their inventory).
 - Fixed XP Potions not spawning from dino egg laying.
 
-## Version 6 - 2023/10/30
+## Version 6 -- 2023/10/30
 - Add ascension items, XP potions (dino laying only), bola and tranq bola.
   - No JugBugs, as the AI is missing from the base game.
 
-## Version 5 - 2023/10/30
+## Version 5 -- 2023/10/30
 - Initial Public Release
