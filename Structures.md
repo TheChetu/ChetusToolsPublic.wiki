@@ -7,10 +7,11 @@
 * Converts organic polymer to polymer at a 2:1 rate (2 organic polymer to 1 polymer)
 * Creates CT Super Fertilizer with two methods:
     * Method 1: 4 Feces, 5 Spoiled Meat, 100 Thatch
-    * Method 2:  2 Fertilizer and 3 Spoiled Meat
+    * Method 2: 2 Fertilizer and 3 Spoiled Meat
 * Can be used to craft the seeds for growing your resource plants from the mod
 * Can convert metal ingots, crystal, polymer, and oil to Element. 
     * The default cost is high for balancing reasons.
+* Can convert feces into sulfur.
 
 **CT Greenhouse Metal Structures**
 * A complete set of Greenhouse structures using the normal assets but changed to match the default metal durability (metal instead of stone strength) and health.
