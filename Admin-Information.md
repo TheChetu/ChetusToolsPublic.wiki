@@ -56,185 +56,185 @@
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/XP/Max/PrimalItemConsumable_XPElixirMax_TheChetu.PrimalItemConsumable_XPElixirMax_TheChetu" 1 1 0 `
 
 ### Healing Elixirs
-**Small Healing Potion**
+**Small Healing Potion** 
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_SmallHealingElixir.PrimalItemConsumable_CT_SmallHealingElixir" 1 1 0 `
  
-**Medium Healing Potion**
+**Medium Healing Potion** 
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_MediumHealingElixir.PrimalItemConsumable_CT_MediumHealingElixir" 1 1 0 `
 
-**Large Healing Potion**
+**Large Healing Potion** 
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_LargeHealingElixir.PrimalItemConsumable_CT_LargeHealingElixir" 1 1 0 `
 
-**Extra Large Healing Potion**
+**Extra Large Healing Potion** 
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_ExtraLargeHealingElixir.PrimalItemConsumable_CT_ExtraLargeHealingElixir" 1 1 0 `
 
-**Max Healing Potion**
+**Max Healing Potion** 
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_MaxHealingElixir.PrimalItemConsumable_CT_MaxHealingElixir" 1 1 0 `
 
 ### Other Elixirs/Consumables
-**Taming Elixir**
+**Taming Elixir** 
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_TamingElixir.PrimalItemConsumable_CT_TamingElixir" 1 1 0 `
  
-**Super Food**
+**Super Food** 
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_SuperFood.PrimalItemConsumable_CT_SuperFood" 1 1 0 `
 
-**Wake Up Elixir**
+**Wake Up Elixir** 
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_WakeUpElixir.PrimalItemConsumable_CT_WakeUpElixir" 1 1 0 `
 
-**Quick Mating Elixir**
+**Quick Mating Elixir** 
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_QuickMatingElixir.PrimalItemConsumable_CT_QuickMatingElixir" 1 1 0 `
 
-**Quick Mating Cheat Elixir** -- Only accessible through admin commands, ignores cooldown.
+**Quick Mating Cheat Elixir** -- Only accessible through admin commands, ignores cooldown. 
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_QuickMatingElixir_Cheat.PrimalItemConsumable_CT_QuickMatingElixir_Cheat" 1 1 0 `
 
-**Engram Unlocker**
+**Engram Unlocker** 
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/EngramUnlocker/PrimalItemConsumable_CT_EngramUnlocker.PrimalItemConsumable_CT_EngramUnlocker" 1 1 0 `
 
-**Imprinting Elixir**
+**Imprinting Elixir** 
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_ImprintingElixir.PrimalItemConsumable_CT_ImprintingElixir'" 1 1 0 `
 
-**Breathing Elixir**
+**Breathing Elixir** 
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_BreathingElixir.PrimalItemConsumable_CT_BreathingElixir" 1 1 0 `
 
-**Crafting Elixir**
+**Crafting Elixir** 
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_CraftingElixir.PrimalItemConsumable_CT_CraftingElixir" 1 1 0 `
 
-**Dino Mind Wipe Elixir**
+**Dino Mind Wipe Elixir** 
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_DinoMindWipeElixir.PrimalItemConsumable_CT_DinoMindWipeElixir" 1 1 0 `
 
-**Dino Repellant**
+**Dino Repellant** 
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_DinoRepellant.PrimalItemConsumable_CT_DinoRepellant" 1 1 0 `
 
-**Gender Change Elixir**
+**Gender Change Elixir** 
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_GenderChangeElixir.PrimalItemConsumable_CT_GenderChangeElixir" 1 1 0 `
 
-**Mutagen Elixir**
+**Mutagen Elixir** 
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumableGeneric_CT_Mutagen_Elixir.PrimalItemConsumableGeneric_CT_Mutagen_Elixir" 1 1 0 `
 
-**Re-Imprinting Elixir**
+**Re-Imprinting Elixir** 
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumableGeneric_CT_ReImprinting_Elixir.PrimalItemConsumableGeneric_CT_ReImprinting_Elixir" 1 1 0 `
 
 ## Farming
 ### Seeds
-**Ammonite Bile**
+**Ammonite Bile** 
 * `cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_Ammonite_Bile.PrimalItemConsumable_CT_Seed_Ammonite_Bile" 1 1 0 `
 
-**Angler Gel**
+**Angler Gel** 
 * `cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_AnglerGel.PrimalItemConsumable_CT_Seed_AnglerGel" 1 1 0 `
 
-**Bio Toxin**
+**Bio Toxin** 
 * `cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_BioToxin.PrimalItemConsumable_CT_Seed_BioToxin" 1 1 0 `
 
-**Cactus Sap**
+**Cactus Sap** 
 
-**Crystal**
+**Crystal** 
 * `cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_Crystal.PrimalItemConsumable_CT_Seed_Crystal" 1 1 0 `
 
-**Leech Blood**
+**Leech Blood** 
 * `cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_Leech_Blood.PrimalItemConsumable_CT_Seed_Leech_Blood" 1 1 0 `
 
-**Oil**
+**Oil** 
 * `cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_Oil.PrimalItemConsumable_CT_Seed_Oil" 1 1 0 `
 
-**Organic Polymer**
+**Organic Polymer** 
 * `cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_Organic_Polymer.PrimalItemConsumable_CT_Seed_Organic_Polymer" 1 1 0 `
 
-**Pearls (Silica and Black)**
+**Pearls (Silica and Black)** 
 * `cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_Pearls.PrimalItemConsumable_CT_Seed_Pearls" 1 1 0 `
 
-**Rare Flower**
+**Rare Flower** 
 * `cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_RareFlower.PrimalItemConsumable_CT_Seed_RareFlower" 1 1 0 `
 
-**Rare Mushroom**
+**Rare Mushroom** 
 * `cheat giveitem "/ChetusTools/Core/Items/Seeds/PrimalItemConsumable_CT_Seed_RareMushroom.PrimalItemConsumable_CT_Seed_RareMushroom" 1 1 0 `
 
-**Sap**
+**Sap** 
 
-**Sulfur**
+**Sulfur** 
 
 ### Fertilizer
-**CT Super Fertilizer**
+**CT Super Fertilizer** 
 * `cheat giveitem "/ChetusTools/Core/Structures/CTSpoilandCraft/Spoils/PrimalItemConsumable_CT_Super_Fertilizer.PrimalItemConsumable_CT_Super_Fertilizer" 1 1 0 `
 
 ### Farming Structures
-**CT Large Crop Plot**
+**CT Large Crop Plot** 
 
-**CT Bee Hive**
+**CT Bee Hive** 
 * `cheat giveitem "/ChetusTools/Core/Structures/CTBeeHive/PrimalItemStructure_CT_BeeHive.PrimalItemStructure_CT_BeeHive" 1 1 0 `
 
 ## Structures
-**CT Spoil and Crafter**
+**CT Spoil and Crafter** 
 * `cheat giveitem "/ChetusTools/Core/Structures/CTSpoilandCraft/PrimalItemStructure_SpoilandCrafter_TheChetu.PrimalItemStructure_SpoilandCrafter_TheChetu" 1 1 0 `
 
-**CT Capture Ball Storage**
+**CT Capture Ball Storage** 
 * `cheat giveitem "/ChetusTools/Core/Structures/CTCaptureBallStorage/PrimalItemStructure_CT_CaptureBall_Storage.PrimalItemStructure_CT_CaptureBall_Storage" 1 1 0 `
 
-**CT Bee Hive**
+**CT Bee Hive** 
 * `cheat giveitem "/ChetusTools/Core/Structures/CTBeeHive/PrimalItemStructure_CT_BeeHive.PrimalItemStructure_CT_BeeHive" 1 1 0 `
 
-**CT Beer Barrel**
+**CT Beer Barrel** 
 * `cheat giveitem "/ChetusTools/Core/Structures/CTBeerBarrel/PrimalItemStructure_CT_BeerBarrel.PrimalItemStructure_CT_BeerBarrel" 1 1 0 `
 
 ### Greenhouse Structures
-**CT Greenhouse Ceiling**
+**CT Greenhouse Ceiling** 
 * `cheat giveitem "/ChetusTools/Core/Structures/CTGreenhouseMetal/PrimalItemStructure_CT_GreenhouseCeiling.PrimalItemStructure_CT_GreenhouseCeiling" 1 1 0 `
 
-**CT Greenhouse Door**
+**CT Greenhouse Door** 
 * `cheat giveitem "/ChetusTools/Core/Structures/CTGreenhouseMetal/PrimalItemStructure_CT_GreenhouseDoor.PrimalItemStructure_CT_GreenhouseDoor" 1 1 0 `
 
-**CT Greenhouse Roof**
+**CT Greenhouse Roof** 
 * `cheat giveitem "/ChetusTools/Core/Structures/CTGreenhouseMetal/PrimalItemStructure_CT_GreenhouseRoof.PrimalItemStructure_CT_GreenhouseRoof" 1 1 0 `
 
-**CT Greenhouse Wall**
+**CT Greenhouse Wall** 
 * `cheat giveitem "/ChetusTools/Core/Structures/CTGreenhouseMetal/PrimalItemStructure_CT_GreenhouseWall.PrimalItemStructure_CT_GreenhouseWall" 1 1 0 `
 
-**CT Greenhouse Sloped Wall**
+**CT Greenhouse Sloped Wall** 
 * `cheat giveitem "/ChetusTools/Core/Structures/CTGreenhouseMetal/PrimalItemStructure_CT_GreenhouseWall_Sloped_Left.PrimalItemStructure_CT_GreenhouseWall_Sloped_Left" 1 1 0 `
 
-**CT Magic Water Mushroom**
+**CT Magic Water Mushroom** 
 * `cheat giveitem "/ChetusTools/Core/Structures/CTMushroomWaterTree/PrimalItemStructure_CT_MagicWaterMushroom.PrimalItemStructure_CT_MagicWaterMushroom" 1 1 0 `
 
 ## Tools
-**CT Bola**
+**CT Bola** 
 * `cheat giveitem "/ChetusTools/Core/Items/Tools/Bola/PrimalItem_WeaponChetuBola.PrimalItem_WeaponChetuBola' 1 1 0 `
 
-**CT Tranq Bola**
+**CT Tranq Bola** 
 * `cheat giveitem "/ChetusTools/Core/Items/Tools/TranqBola/PrimalItem_WeaponChetuTranqBola.PrimalItem_WeaponChetuTranqBola" 1 1 0 `
 
-**CT Bonus Hatchet**
+**CT Bonus Hatchet** 
 * `cheat giveitem "/ChetusTools/Core/Items/Tools/Hatchet/PrimalItem_WeaponBonusHatchet_TheChetu.PrimalItem_WeaponBonusHatchet_TheChetu" 1 1 0 `
 
-**CT Bonus Pick**
+**CT Bonus Pick** 
 * `cheat giveitem "/ChetusTools/Core/Items/Tools/Pick/PrimalItem_WeaponBonusMetalPick_TheChetu.PrimalItem_WeaponBonusMetalPick_TheChetu" 1 1 0 `
 
-**CT Bonus Sickle**
+**CT Bonus Sickle** 
 * `cheat giveitem "/ChetusTools/Core/Items/Tools/Sickle/PrimalItem_WeaponBonusSickle_TheChetu.PrimalItem_WeaponBonusSickle_TheChetu" 1 1 0 `
 
-**CT Capture Ball**
+**CT Capture Ball** 
 * `cheat giveitem "/ChetusTools/Core/Items/Tools/CaptureBall/PrimalItem_CT_WeaponEmptyCaptureBall.PrimalItem_CT_WeaponEmptyCaptureBall" 1 1 0 `
 
-**CT Level Up Counter**
+**CT Level Up Counter** 
 * `cheat giveitem "/ChetusTools/Core/Items/Tools/LevelUpCounter/PrimalItemConsumable_CT_LvlUpCounter.PrimalItemConsumable_LvlUpCounter" 1 1 0 `
 
-**CT Pickup Relic**
+**CT Pickup Relic** 
 * `cheat giveitem "/ChetusTools/Core/Items/Tools/Pickup/PrimalItemWeapon_CTPickup.PrimalItemWeapon_CTPickup" 1 1 0 `
  
 ## Resources
 ### Berries
-**Blackberry**
+**Blackberry** 
 * `cheat giveitem "/ChetusTools/Core/Resources/PrimalItemConsumable_Berry_Blackberry.PrimalItemConsumable_Berry_Blackberry" 1 1 0 `
 
-**Blueberry**
+**Blueberry** 
 * `cheat giveitem "/ChetusTools/Core/Resources/PrimalItemConsumable_Berry_Blueberry.PrimalItemConsumable_Berry_Blueberry" 1 1 0 `
 
-**Raspberry**
+**Raspberry** 
 * `cheat giveitem "/ChetusTools/Core/Resources/PrimalItemConsumable_Berry_Raspberry.PrimalItemConsumable_Berry_Raspberry" 1 1 0 `
 
 ### Kibble Paste
 * `cheat giveitem "/ChetusTools/Core/Resources/PrimalItemConsumable_CT_KibblePaste.PrimalItemConsumable_CT_KibblePaste" 1 1 0 `
 
 ## Tranq Arrows
-**CT 100x Tranq Arrow**
+**CT 100x Tranq Arrow** 
 * `cheat giveitem "/ChetusTools/Core/Items/Tranqs/100x/PrimalItemAmmo_CT_ArrowTranq100x.PrimalItemAmmo_CT_ArrowTranq100x" 1 1 0 `
 
 **CT 50x Tranq Arrow**
@@ -325,16 +325,16 @@
 ### Other Elixirs and Consumables
 **Taming Elixir** 
 * `cheat gfi TamingElixir 1 1 0 `
- 
+
 **Super Food** 
 * `cheat gfi SuperFood 1 1 0 `
 
 **Wake Up Elixir** 
 * `cheat gfi WakeUpElixir 1 1 0 `
- 
+
 **Quick Mating Elixir** 
 * `cheat gfi QuickMatingElixir 1 1 0 `
- 
+
 **Quick Mating Cheat Elixir** -- Only accessible through admin commands, ignores cooldown. 
 * `cheat gfi QuickMatingElixir_Cheat 1 1 0 `
  
@@ -343,25 +343,25 @@
 
 **Imprinting Elixir** 
 * `cheat gfi ImprintingElixir 1 1 0 `
- 
+
 **Breathing Elixir** 
 * `cheat gfi BreathingElixir 1 1 0 `
- 
+
 **Crafting Elixir** 
 * `cheat gfi CraftingElixir 1 1 0 `
- 
+
 **Dino Mind Wipe Elixir** 
 * `cheat gfi DinoMindWipeElixir 1 1 0 `
- 
+
 **Dino Repellant** 
 * `cheat gfi DinoRepellant 1 1 0 `
  
 **Gender Change Elixir** 
 * `cheat gfi GenderChangeElixir 1 1 0 `
- 
+
 **Mutagen Elixir** 
 * ` cheat gfi Mutagen_Elixir 1 1 0 `
- 
+
 **Re-Imprinting Elixir** 
 * `cheat gfi ReImprinting_Elixir 1 1 0 `
 
@@ -375,31 +375,31 @@
 **Oil** 
 * `cheat gfi Seed_Oil 1 1 0 `
 
-**Organic Polymer**
+**Organic Polymer** 
 * `cheat gfi Seed_Organic_Polymer 1 1 0 `
 
-**Pearls (Silica and Black)**
+**Pearls (Silica and Black)** 
 * `cheat gfi Seed_Pearls 1 1 0 `
 
-**Rare Flower**
+**Rare Flower** 
 * `cheat gfi Seed_RareFlower 1 1 0 `
 
-**Rare Mushroom**
+**Rare Mushroom** 
 * `cheat gfi Seed_RareMushroom 1 1 0 `
 
-**Ammonite Bile**
+**Ammonite Bile** 
 * `cheat gfi Seed_Ammonite_Bile 1 1 0 `
 
-**Bio Toxin**
+**Bio Toxin** 
 * `cheat gfi Seed_BioToxin 1 1 0 `
 
-**Leech Blood**
+**Leech Blood** 
 * `cheat gfi Seed_Leech_Blood 1 1 0 `
 
-**Super Fertilizer**
+**Super Fertilizer** 
 * `cheat gfi Super_Fertilizer 1 1 0 `
 
-## **Structures**
+## Structures
  
 **Spoil and Crafter** 
 * `cheat gfi SpoilandCrafter 1 1 0 `
@@ -407,9 +407,9 @@
 **Capture Ball Storage** 
 * `cheat gfi CaptureBall_Storage 1 1 0 `
 
-**Bee Hive**
+**Bee Hive** 
 * `cheat gfi CT_BeeHive 1 1 0 `
- 
+
 **Beer Barrel** 
 * `cheat gfi CT_BeerBarrel 1 1 0 `
 
@@ -450,10 +450,10 @@ cheat gfi CT_GreenhouseWall 1 1 0
 
 **Sickle** 
 * `cheat gfi WeaponBonusSickle 1 1 0 `
- 
+
 **Capture Ball** 
 * `cheat gfi WeaponEmptyCaptureBall 1 1 0 `
- 
+
 **Level Up Counter** 
 * `cheat gfi CT_LvlUpCounter 1 1 0 `
 
