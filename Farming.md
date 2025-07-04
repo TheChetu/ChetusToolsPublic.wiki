@@ -5,6 +5,7 @@
 * 1/4th the size of a large crop plot.
 * Snaps to foundations so 4 can fit on a single foundation.
 * Stackable.
+* Doubles the maximum number of fruits a crop can generate before being collected.
 
 
 ### **Seeds**
