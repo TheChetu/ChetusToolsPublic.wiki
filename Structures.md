@@ -76,7 +76,6 @@
 * Charcoal burning time is 30 seconds by default.
 * 1/4 the size of the base game industrial forge.
 * Unlockable at level 35.
-* Has Wireless Crafting!
 
 ### **CT Tek Replicator**
 * A small Tek Replicator. 1/4th the size of the base game replicator.
