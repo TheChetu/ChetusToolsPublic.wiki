@@ -218,7 +218,10 @@
 
 **CT Pickup Relic** 
 * `cheat giveitem "/ChetusTools/Core/Items/Tools/Pickup/PrimalItemWeapon_CTPickup.PrimalItemWeapon_CTPickup" 1 1 0 `
- 
+
+**CT Dino Armor** 
+* `cheat giveitem "/ChetusTools/Core/Items/DinoArmor/PrimalItemCostume_CT_DinoArmor.PrimalItemCostume_CT_DinoArmor" 1 1 0 `
+
 ## Resources
 ### Berries
 **Blackberry** 
@@ -457,6 +460,9 @@
 **Level Up Counter** 
 * `cheat gfi CT_LvlUpCounter 1 1 0 `
 
+**Dino Armor** 
+* `cheat gfi DinoArmor 1 1 0 `
+
 # Engrams
 ```
 **Elixirs**
@@ -518,8 +524,12 @@ EngramEntry_CT_MagicMushroom_C
 EngramEntry_CT_CharcoalMaker_C
 EngramEntry_CT_CropPlot_Large_C
 EngramEntry_CT_EggIncubator_C
+EngramEntry_CT_StandingTorch_C
 EngramEntry_CT_Freezer_C
 EngramEntry_CT_TekGen_C
+EngramEntry_CT_TekReplicator_C
+EngramEntry_CT_MetalVault_C
+EngramEntry_CT_IndustrialForge_C
 
 **Tools**
 EngramEntry_BonusHatchet_TheChetu_C
@@ -530,6 +540,8 @@ EngramEntry_ChetuDinoPickUp_C
 EngramEntry_ChetuTranqBola_C
 EngramEntry_CT_CaptureBall_C
 EngramEntry_CT_LevelUpCounter_C
+EngramEntry_CT_SprayPainter_C
+EngramEntry_CT_DinoArmor_C
 
 **Tranqs**
 EngramEntry_CT_TranqArrow_100x_C
@@ -538,6 +550,22 @@ EngramEntry_CT_TranqArrow_20x_C
 EngramEntry_CT_TranqArrow_10x_C
 EngramEntry_CT_TranqArrow_4x_C
 EngramEntry_CT_TranqArrow_2x_C
+
+**Ascenders**
+EngramEntry_CT_Ascender_AllNotes_C
+EngramEntry_CT_Ascender_Chibi_C
+EngramEntry_CT_Ascender_OverseerAlpha_C
+EngramEntry_CT_Ascender_OverseerBeta_C
+EngramEntry_CT_Ascender_OverseerGamma_C
+EngramEntry_CT_Ascender_Rockwell_Gen2Alpha_C
+EngramEntry_CT_Ascender_Rockwell_Gen2Beta_C
+EngramEntry_CT_Ascender_Rockwell_Gen2Gamma_C
+EngramEntry_CT_Ascender_RockwellAlpha_C
+EngramEntry_CT_Ascender_RockwellBeta_C
+EngramEntry_CT_Ascender_RockwellGamma_C
+EngramEntry_CT_Ascender_VRMainBossAlpha_C
+EngramEntry_CT_Ascender_VRMainBossBeta_C
+EngramEntry_CT_Ascender_VRMainBossGamma_C
 ```
 
 # Configurable Settings
@@ -600,4 +628,24 @@ FlightPVP=false
 FlightTime=60.00
 GCMTime=180.00
 SuperTamingAllowed=false
+```
+
+# Override Examples
+Any item you want to override must have an Engram, so please check the Engram list first. The following list would make all the Ascender Items and the Super Taming Food have Wood costs only. 1000 for each Ascender Item and 10000 for the Super Taming Food. These are just examples.
+```ini
+ConfigOverrideItemCraftingCosts=(ItemClassString="PrimalItem_Ascender_AllNotes_C",BaseCraftingResourceRequirements=((ResourceItemTypeString="PrimalItemResource_Wood_C",BaseResourceRequirement=1000.0,bCraftingRequireExactResourceType=false)))
+ConfigOverrideItemCraftingCosts=(ItemClassString="PrimalItem_Ascender_Chibi_C",BaseCraftingResourceRequirements=((ResourceItemTypeString="PrimalItemResource_Wood_C",BaseResourceRequirement=1000.0,bCraftingRequireExactResourceType=false)))
+ConfigOverrideItemCraftingCosts=(ItemClassString="PrimalItem_Ascender_OverseerAlpha_C",BaseCraftingResourceRequirements=((ResourceItemTypeString="PrimalItemResource_Wood_C",BaseResourceRequirement=1000.0,bCraftingRequireExactResourceType=false)))
+ConfigOverrideItemCraftingCosts=(ItemClassString="PrimalItem_Ascender_OverseerBeta_C",BaseCraftingResourceRequirements=((ResourceItemTypeString="PrimalItemResource_Wood_C",BaseResourceRequirement=1000.0,bCraftingRequireExactResourceType=false)))
+ConfigOverrideItemCraftingCosts=(ItemClassString="PrimalItem_Ascender_OverseerGamma_C",BaseCraftingResourceRequirements=((ResourceItemTypeString="PrimalItemResource_Wood_C",BaseResourceRequirement=1000.0,bCraftingRequireExactResourceType=false)))
+ConfigOverrideItemCraftingCosts=(ItemClassString="PrimalItem_Ascender_Rockwell_Gen2Alpha_C",BaseCraftingResourceRequirements=((ResourceItemTypeString="PrimalItemResource_Wood_C",BaseResourceRequirement=1000.0,bCraftingRequireExactResourceType=false)))
+ConfigOverrideItemCraftingCosts=(ItemClassString="PrimalItem_Ascender_Rockwell_Gen2Beta_C",BaseCraftingResourceRequirements=((ResourceItemTypeString="PrimalItemResource_Wood_C",BaseResourceRequirement=1000.0,bCraftingRequireExactResourceType=false)))
+ConfigOverrideItemCraftingCosts=(ItemClassString="PrimalItem_Ascender_Rockwell_Gen2Gamma_C",BaseCraftingResourceRequirements=((ResourceItemTypeString="PrimalItemResource_Wood_C",BaseResourceRequirement=1000.0,bCraftingRequireExactResourceType=false)))
+ConfigOverrideItemCraftingCosts=(ItemClassString="PrimalItem_Ascender_RockwellAlpha_C",BaseCraftingResourceRequirements=((ResourceItemTypeString="PrimalItemResource_Wood_C",BaseResourceRequirement=1000.0,bCraftingRequireExactResourceType=false)))
+ConfigOverrideItemCraftingCosts=(ItemClassString="PrimalItem_Ascender_RockwellBeta_C",BaseCraftingResourceRequirements=((ResourceItemTypeString="PrimalItemResource_Wood_C",BaseResourceRequirement=1000.0,bCraftingRequireExactResourceType=false)))
+ConfigOverrideItemCraftingCosts=(ItemClassString="PrimalItem_Ascender_RockwellGamma_C",BaseCraftingResourceRequirements=((ResourceItemTypeString="PrimalItemResource_Wood_C",BaseResourceRequirement=1000.0,bCraftingRequireExactResourceType=false)))
+ConfigOverrideItemCraftingCosts=(ItemClassString="PrimalItem_Ascender_VRMainBossAlpha_C",BaseCraftingResourceRequirements=((ResourceItemTypeString="PrimalItemResource_Wood_C",BaseResourceRequirement=1000.0,bCraftingRequireExactResourceType=false)))
+ConfigOverrideItemCraftingCosts=(ItemClassString="PrimalItem_Ascender_VRMainBossBeta_C",BaseCraftingResourceRequirements=((ResourceItemTypeString="PrimalItemResource_Wood_C",BaseResourceRequirement=1000.0,bCraftingRequireExactResourceType=false)))
+ConfigOverrideItemCraftingCosts=(ItemClassString="PrimalItem_Ascender_VRMainBossGamma_C",BaseCraftingResourceRequirements=((ResourceItemTypeString="PrimalItemResource_Wood_C",BaseResourceRequirement=1000.0,bCraftingRequireExactResourceType=false)))
+ConfigOverrideItemCraftingCosts=(ItemClassString="PrimalItemConsumable_CT_SuperTamingFood_C",BaseCraftingResourceRequirements=((ResourceItemTypeString="PrimalItemResource_Wood_C",BaseResourceRequirement=10000.0,bCraftingRequireExactResourceType=true)))
 ```
