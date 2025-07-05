@@ -57,6 +57,26 @@
 * 1/4th the size of a large crop plot.
 * Snaps to foundations so 4 can fit on a single foundation.
 * Stackable.
+* Doubles the maximum number of fruits a crop can generate before being collected.
 
 ### **CT Egg Incubator**
 * An Egg Incubator with 30 slots!
+
+### **CT Vault**
+* 1000 slots by default. (Configurable by INI settings)
+* Half the cost of the base game vault.
+* 1/2 the size of the base game vault.
+* Unlockable at level 30.
+
+### **CT Industrial Forge**
+* Double the output and slots of the base game vault (40 metal per craft time and 500 slots).
+* Can use wood as fuel.
+* Wood burning time is 60 seconds by default. It will produce charcoal from the wood after it is burned.
+* Can use charcoal as fuel.
+* Charcoal burning time is 30 seconds by default.
+* 1/4 the size of the base game industrial forge.
+* Unlockable at level 35.
+* Has Wireless Crafting!
+
+### **CT Tek Replicator**
+* A small Tek Replicator. 1/4th the size of the base game replicator.
