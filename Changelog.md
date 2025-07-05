@@ -1,4 +1,19 @@
 # Current Version
+## Version 44 -- 2025/07/05
+- Fixed Magic Water Mushroom so that it does not require placement in water.
+- Added CT Fertilizer Quick Crafts. These require double the resources but can be crafted almost instantly!
+- Added CT Industrial Forge, more slots than the base game version, can use wood or charcoal for fuel in addition to standard fuels, unlockable at level 35. Half the size. Will burn wood to charcoal. Cooks metal at twice the base game rate.
+- Wireless crafting is functional on Spoil and Crafter and Freezer.
+- Added CT Vault, 1000 slots, half the cost, half the size, unlockable at level 30!
+- Fixed some GCM Elixir checks.
+- Enabled the Engram Reset so it can be learned/used.
+- Reduced Conversion speed of Fertilizer -> CT Super Fertilizer from 10 minutes to 1 minute.
+- Added some additional checks for various edge cases causing issues.
+- All Ascension Items have been given Engrams, learned at level 50. This allows Admins to use Crafting Overrides to change the resource requirements so they can be used on any map with any requirements.
+- Added CT Tek Replication. A smaller Replicator, 1/4th of the base game version. 
+- Added Dino Armor Costume. A costume that can be equipped on any dino to give them a little extra armor.
+
+# Previous Versions
 ## Version 43 -- 2025/07/01
 - Cactus Seed Engram level changed to level 15.
 - Reduced Sulfur Plant Size by 90%.
@@ -12,7 +27,6 @@
 - Changed some folder definitions around to consolidate some things for Folder View.
 - Fixed the deployment of old dinos. These were broken due to data corruption across ASA versions. Implemented a workaround. New captures do not have this issue. If you run into a dino that will not deploy without a specific reason, please let me know so I can fix it if possible.
 
-# Previous Versions
 ## Version 42 -- 2025/06/28
 - Change Cactus Plant to a cactus model and enabled.
 - Cactus seed can be crafted with Cactus Sap or Sap.
