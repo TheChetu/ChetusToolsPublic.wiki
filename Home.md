@@ -8,6 +8,7 @@ Welcome to the ARK Survival Ascended Chetu's Tools wiki!
       * [Weapons and Tools](https://github.com/TheChetu/ChetusToolsPublic/wiki/Weapons-and-Tools)
       * [Farming](https://github.com/TheChetu/ChetusToolsPublic/wiki/Farming)
       * [Structures](https://github.com/TheChetu/ChetusToolsPublic/wiki/Structures)
+      * [Elixirs and Potions](https://github.com/TheChetu/ChetusToolsPublic/wiki/Elixirs-and-Potions)
       * [Ascension](https://github.com/TheChetu/ChetusToolsPublic/wiki/Ascension)
       * [Admin Info](https://github.com/TheChetu/ChetusToolsPublic/wiki/Admin-Information)
       * [Changelog](https://github.com/TheChetu/ChetusToolsPublic/wiki/Changelog)
