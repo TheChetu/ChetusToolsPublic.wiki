@@ -90,6 +90,9 @@
 **Engram Unlocker** 
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/EngramUnlocker/PrimalItemConsumable_CT_EngramUnlocker.PrimalItemConsumable_CT_EngramUnlocker" 1 1 0 `
 
+**Engram Reset**
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/EngramUnlocker/PrimalItemConsumable_CT_EngramReset.PrimalItemConsumable_CT_EngramReset" 1 1 0 `
+
 **Imprinting Elixir** 
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_ImprintingElixir.PrimalItemConsumable_CT_ImprintingElixir'" 1 1 0 `
 
@@ -118,13 +121,19 @@
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_SuperTamingFood.PrimalItemConsumable_CT_SuperTamingFood" 1 1 0 `
 
 **Baby Mutating Elixir** 
-* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_BabyMutatingElixir.PrimalItemConsumable_CT_BabyMutatingElixir" 1 1 0`
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_BabyMutatingElixir.PrimalItemConsumable_CT_BabyMutatingElixir" 1 1 0 `
 
-** Dino Super Growth Formula** 
-* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_DinoSuperGrowthFormula.PrimalItemConsumable_CT_DinoSuperGrowthFormula" 1 1 0`
+**Dino Super Growth Formula** 
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_DinoSuperGrowthFormula.PrimalItemConsumable_CT_DinoSuperGrowthFormula" 1 1 0 `
 
 **Super Stim** 
-* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_SuperStim.PrimalItemConsumable_CT_SuperStim" 1 1 0`
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_SuperStim.PrimalItemConsumable_CT_SuperStim" 1 1 0 `
+
+**GCM Elixir**
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_GCMElixir.PrimalItemConsumable_CT_GCMElixir" 1 1 0 `
+
+**Flight Elixir**
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_FlightElixir.PrimalItemConsumable_CT_FlightElixir" 1 1 0 `
 
 ## Farming
 ### Seeds
