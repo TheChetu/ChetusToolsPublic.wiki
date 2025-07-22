@@ -1,4 +1,34 @@
 # Current Version
+## Version 45 -- 2025/07/22
+- Fixed Mutating Elixir, now gives notifications on the result of use. Only applies to the dino that consumes it rather than globally. This also means that any that have had it applied in the past will need to have it used on it again.
+- Updated Beer Barrel to give 3 beer per craft (3 hours).
+- Added Dino Oxygen Tank
+  - Is your favorite dino a mouth breather? Do you want to go for a swim but that best friend of yours can't breathe? Look no further, the Dino Oxygen Tank has you covered. Equip your bud with this and they won't have to worry about that pesky breathing thing.
+  - Uses Costume slot.
+- Added Tek Barrier
+  - A shield generator which can use the TekGen for power or Element.
+  - 50% smaller structure than base game Shield/Forcefield.
+  - Powers up in 5 seconds instead of 5 minutes.
+  - More scaling options. Increases at 0.1 or 0.5 radius up to the same maximum as the base game.
+- Added Dino Super Growth Formula
+  - Instantly makes any baby dino an adult.
+- Added Super Stim
+  - Gives you or your dino unlimited stamina for 2 minutes but then massively increases your stamina consumption for 1 minute after.
+  - Will apply to your dino if used when riding.
+- Magic Mushroom has been slightly reduced in size
+- Added Map and Key Storage
+  - Extends the spoil time of maps and keys by 10x.
+- Fixed Capture Balls restoring buffs on release; this was broken due to base-game functionality.
+- Added CT Tek Armor
+  - Buffed Tek Armor for Admins
+  - This can only be spawned by using cheat commands.
+  - High Hypothermal Insulation
+  - High Hyperthermal Insulation
+  - High Durability
+  - No Element Requirement
+  - Can rocket forward while flying/hovering.
+
+# Previous Versions
 ## Version 44 -- 2025/07/05
 - Fixed Magic Water Mushroom so that it does not require placement in water.
 - Added CT Fertilizer Quick Crafts. These require double the resources but can be crafted almost instantly!
@@ -13,7 +43,6 @@
 - Added CT Tek Replication. A smaller Replicator, 1/4th of the base game version. 
 - Added Dino Armor Costume. A costume that can be equipped on any dino to give them a little extra armor.
 
-# Previous Versions
 ## Version 43 -- 2025/07/01
 - Cactus Seed Engram level changed to level 15.
 - Reduced Sulfur Plant Size by 90%.
