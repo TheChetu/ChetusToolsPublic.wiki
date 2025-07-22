@@ -114,6 +114,18 @@
 **Re-Imprinting Elixir** 
 * `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumableGeneric_CT_ReImprinting_Elixir.PrimalItemConsumableGeneric_CT_ReImprinting_Elixir" 1 1 0 `
 
+**Super Taming Food**
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_SuperTamingFood.PrimalItemConsumable_CT_SuperTamingFood" 1 1 0 `
+
+**Baby Mutating Elixir** 
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_BabyMutatingElixir.PrimalItemConsumable_CT_BabyMutatingElixir" 1 1 0`
+
+** Dino Super Growth Formula** 
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_DinoSuperGrowthFormula.PrimalItemConsumable_CT_DinoSuperGrowthFormula" 1 1 0`
+
+**Super Stim** 
+* `cheat giveitem "/ChetusTools/Core/Items/Potions/Elixirs/PrimalItemConsumable_CT_SuperStim.PrimalItemConsumable_CT_SuperStim" 1 1 0`
+
 ## Farming
 ### Seeds
 **Ammonite Bile** 
@@ -255,6 +267,30 @@
 **CT 2x Tranq Arrow**
 * `cheat giveitem "/ChetusTools/Core/Items/Tranqs/2x/PrimalItemAmmo_CT_ArrowTranq2x.PrimalItemAmmo_CT_ArrowTranq2x" 1 1 0 `
 
+## Armor
+### Dino "Costumes"
+**Dino Armor** 
+* `cheat giveitem "/ChetusTools/Core/Items/DinoArmor/PrimalItemCostume_CT_DinoArmor.PrimalItemCostume_CT_DinoArmor" 1 1 0`
+
+**Dino Oxygen Tank** 
+* `cheat giveitem "/ChetusTools/Core/Items/DinoArmor/PrimalItemCostume_CT_DinoOxygenTank.PrimalItemCostume_CT_DinoOxygenTank" 1 1 0`
+
+### Tek Admin Armor
+**CT Tek Boots**
+* `cheat giveitem "/ChetusTools/Core/Items/Armor/TEK/PrimalItemArmor_CT_TekBoots.PrimalItemArmor_CT_TekBoots" 1 0 0`
+
+**CT Tek Gloves**
+* `cheat giveitem "/ChetusTools/Core/Items/Armor/TEK/PrimalItemArmor_CT_TekGloves.PrimalItemArmor_CT_TekGloves" 1 0 0`
+
+**CT Tek Helmet**
+* `cheat giveitem "/ChetusTools/Core/Items/Armor/TEK/PrimalItemArmor_CT_TekHelmet.PrimalItemArmor_CT_TekHelmet" 1 0 0`
+
+**CT Tek Pants**
+* `cheat giveitem "/ChetusTools/Core/Items/Armor/TEK/PrimalItemArmor_CT_TekPants.PrimalItemArmor_CT_TekPants" 1 0 0`
+
+**CT Tek Shirt**
+* `cheat giveitem "/ChetusTools/Core/Items/Armor/TEK/PrimalItemArmor_CT_TekShirt.PrimalItemArmor_CT_TekShirt" 1 0 0`
+
 # GFI Short Codes 
 ## Ascension Items 
 **All Explorer Note Unlock** -- Will not persist through death/restart so use the levels before doing those actions because the levels will stay. 
@@ -367,6 +403,18 @@
 
 **Re-Imprinting Elixir** 
 * `cheat gfi ReImprinting_Elixir 1 1 0 `
+
+**Super Taming Food**
+* `cheat gfi SuperTamingFood 1 1 0 `
+
+**Baby Mutating Elixir**
+* `cheat gfi MutatingElixir 1 1 0 `
+
+**Dino Super Growth Formula**
+* `cheat gfi SuperGrowth 1 1 0 `
+
+**Super Stim**
+* `cheat gfi SuperStim 1 1 0 `
 
 ## Farming
 **Angler Gel** 
@@ -488,6 +536,10 @@ EngramEntry_CT_DinoRepellant_C
 EngramEntry_CT_FlightElixir_C
 EngramEntry_CT_GCMElixir_C
 EngramEntry_CT_GenderChangeElixir_C
+EngramEntry_CT_SuperTamingFood_C
+EngramEntry_CT_BabyMutatingElixir_C
+EngramEntry_CT_DinoSuperGrowthFormula_C
+EngramEntry_CT_SuperStim_C
 
 **Resources**
 EngramEntry_CT_Element_Converter_C
@@ -542,6 +594,7 @@ EngramEntry_CT_CaptureBall_C
 EngramEntry_CT_LevelUpCounter_C
 EngramEntry_CT_SprayPainter_C
 EngramEntry_CT_DinoArmor_C
+EngramEntry_CT_DinoOxygenTank_C
 
 **Tranqs**
 EngramEntry_CT_TranqArrow_100x_C
