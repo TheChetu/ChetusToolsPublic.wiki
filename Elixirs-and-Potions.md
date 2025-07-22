@@ -105,6 +105,9 @@
 * Unlocks all engrams.
 * Can unlock Tek Engrams with INI option.
 
+**Engram Reset**
+* Resets all your engrams without touching your stats.
+
 **Breathing Elixir**
 * Massively decreases oxygen and stamina drain and increases stamina regeneration.
 * For use while swimming.
@@ -119,8 +122,10 @@
 
 **Flight Elixir**
 * Allows you to fly when consumed.
+* Default duration is 3 minutes, can be configured through INI option.
 * Must be enabled through INI option on PvP servers.
 
 **GCM Elixir**
 * Gives creative mode when consumed.
+* Default duration is 3 minutes, can be configured through INI option.
 * Must be enabled through INI option.
