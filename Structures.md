@@ -79,3 +79,12 @@
 
 ### **CT Tek Replicator**
 * A small Tek Replicator. 1/4th the size of the base game replicator.
+
+### **CT Map and Key Storage**
+* A chest that increases the spoil time of maps and keys by 10x.
+
+### **CT Tek Barrier**
+* A shield generator which can use the TekGen for power or Element.
+* 50% smaller structure than base game Shield/Forcefield.
+* Powers up in 5 seconds instead of 5 minutes.
+* More scaling options. Increases at 0.1 or 0.5 radius up to the same maximum as the base game.
