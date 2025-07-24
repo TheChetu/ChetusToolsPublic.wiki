@@ -16,3 +16,17 @@ Welcome to the ARK Survival Ascended Chetu's Tools wiki!
   * Absolutely! Go to [Issues](https://github.com/TheChetu/ChetusToolsPublic/issues) and tag your submission as a suggestion, and I'll see what I can do!
 * How do I make a bug report?
   * Go to [Issues](https://github.com/TheChetu/ChetusToolsPublic/issues) and make a post saying what item or functionality is bugged and provide steps to reproduce the bug if necessary. The more detail you provide, the easier it will be to figure out what is happening and why, which also means it will be fixed quicker!
+
+## Credits
+This mod is 100% created/developed solely by [TheChetu](https://www.thechetu.tv). Assets and ideas come from all over the place including:
+* [Structures Plus ASE Mod by orionsun](https://steamcommunity.com/sharedfiles/filedetails/?id=731604991)
+* [Gaia ASE Mod by Akira](https://steamcommunity.com/sharedfiles/filedetails/?id=2745607600)
+* [Primal Fear Mod by Pikkon](https://steamcommunity.com/sharedfiles/filedetails/?id=839162288)
+* [Clean Icons - Mechagnome Edition by AcidWeb](https://github.com/AcidWeb/Clean-Icons-Mechagnome-Edition)
+* <a href="https://www.flaticon.com/free-icons/hormone" title="hormone icons">Hormone icons created by fatihicon - Flaticon</a>
+* <a href="https://www.flaticon.com/free-icons/question-mark" title="question mark icons">Question mark icons created by Freepik - Flaticon</a>
+* <a href="https://www.flaticon.com/free-icons/close" title="close icons">Close icons created by Fathema Khanom - Flaticon</a>
+* <a href="https://www.flaticon.com/free-icons/notification" title="notification icons">Notification icons created by Freepik - Flaticon</a>
+* <a href="https://www.flaticon.com/free-icons/alert" title="alert icons">Alert icons created by meaicon - Flaticon</a>
+* <a href="https://www.flaticon.com/free-icons/tired" title="tired icons">Tired icons created by Nuricon - Flaticon</a>
+* <a href="https://www.flaticon.com/free-icons/syringe" title="syringe icons">Syringe icons created by Freepik - Flaticon</a>
