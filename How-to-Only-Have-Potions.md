@@ -1,6 +1,7 @@
 Since this was asked for on CurseForge, I am providing a simple guide to make this mod only provide the potions.
+This will be possible starting with version 46. The addition of the Potion Crafter will make all potions craftable in the Potion Crafter, only necessary if you do not want the other functions of the mod. The Potion Crafter is disabled by default as it is redundant with the Spoil and Crafter otherwise.
 
-Add the following to your Game.ini under the [/Script/ShooterGame.ShooterGameMode] header to all the non-potion engrams:
+Add the following to your Game.ini under the [/Script/ShooterGame.ShooterGameMode] header to disable all the non-potion engrams and enable the Potion Crafter:
 ```ini
 OverrideNamedEngramEntries=EngramClassName="EngramEntry_BonusHatchet_TheChetu_C",EngramHidden=True,EngramPointsCost=0,EngramLevelRequirement=0,RemoveEngramPreReq=True)
 OverrideNamedEngramEntries=EngramClassName="EngramEntry_BonusPick_TheChetu_C",EngramHidden=True,EngramPointsCost=0,EngramLevelRequirement=0,RemoveEngramPreReq=True)
@@ -77,4 +78,5 @@ OverrideNamedEngramEntries=EngramClassName="EngramEntry_SpoilandCrafter_TheChetu
 OverrideNamedEngramEntries=EngramClassName="EngramEntry_CT_AdvancedGrinder_C",EngramHidden=True,EngramPointsCost=0,EngramLevelRequirement=0,RemoveEngramPreReq=True)
 OverrideNamedEngramEntries=EngramClassName="EngramEntry_CT_BasicGrinder_C",EngramHidden=True,EngramPointsCost=0,EngramLevelRequirement=0,RemoveEngramPreReq=True)
 OverrideNamedEngramEntries=EngramClassName="EngramEntry_CT_Stove_C",EngramHidden=True,EngramPointsCost=0,EngramLevelRequirement=0,RemoveEngramPreReq=True)
+OverrideNamedEngramEntries=EngramClassName="EngramEntry_CT_Potion_Crafter_C",EngramHidden=False,EngramPointsCost=0,EngramLevelRequirement=1,RemoveEngramPreReq=True)
 ```
