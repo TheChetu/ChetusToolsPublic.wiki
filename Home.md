@@ -23,6 +23,9 @@ This mod is 100% created/developed solely by [TheChetu](https://www.thechetu.tv)
 * [Gaia ASE Mod by Akira](https://steamcommunity.com/sharedfiles/filedetails/?id=2745607600)
 * [Primal Fear Mod by Pikkon](https://steamcommunity.com/sharedfiles/filedetails/?id=839162288)
 * [Clean Icons - Mechagnome Edition by AcidWeb](https://github.com/AcidWeb/Clean-Icons-Mechagnome-Edition)
+* [Freezer Mesh](https://www.fab.com/listings/309d1733-ed82-4b57-b3fc-70ec26dc0641)
+* [Potion Crafter Mesh](https://www.fab.com/listings/95a52273-0dff-4529-90cd-c807db6b3590)
+* [Stove Mesh](https://www.fab.com/listings/929d86c4-4780-403d-870b-cc08a357f50a)
 * <a href="https://www.flaticon.com/free-icons/hormone" title="hormone icons">Hormone icons created by fatihicon - Flaticon</a>
 * <a href="https://www.flaticon.com/free-icons/question-mark" title="question mark icons">Question mark icons created by Freepik - Flaticon</a>
 * <a href="https://www.flaticon.com/free-icons/close" title="close icons">Close icons created by Fathema Khanom - Flaticon</a>
