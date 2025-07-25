@@ -651,7 +651,7 @@ Add the following section to your GameUserSettings.ini the values shown are the 
 - The Flight options enable the Flight Elixir on PVP servers via "FlightPVP=true". FlightTime accepts a range of time in seconds between 10 and 180 (3 minutes), and defaults to 1 minute. You cannot stop the flight naturally, so this gives you a parachute at the end to assist your descent.
 - Super Taming Food is disabled by default but enabled by "SuperTamingAllowed=true", instantly tames dinos (craftable clone of Super Test Meat).
 - VaultMax is the number of item slots in the CT Vault. Value between 5 and 30000, default is 1000.
-- Basic and Advanced Grinder Percents change the amount of resources returned on grinding for each grinder (5.0-50.0 for Basic, default 15.0 and 30.0-100.0 for Advanced). The Max Items changes the maximum number of items to return for a single item (10-1000 for Basic, 250 default, and 150-10000 for Advanced, 2500 default).
+- Basic and Advanced Grinder Percents change the amount of resources returned on grinding for each grinder (5.0-50.0 for Basic, default 15.0 and 30.0-100.0 for Advanced). The Max Items changes the maximum number of items to return for a single resource for a single item (10-5000 for Basic, 250 default, and 150-50000 for Advanced, 2500 default).
  
 ```ini
 [ChetusTools] 
