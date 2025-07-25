@@ -78,5 +78,5 @@ OverrideNamedEngramEntries=EngramClassName="EngramEntry_SpoilandCrafter_TheChetu
 OverrideNamedEngramEntries=EngramClassName="EngramEntry_CT_AdvancedGrinder_C",EngramHidden=True,EngramPointsCost=0,EngramLevelRequirement=0,RemoveEngramPreReq=True)
 OverrideNamedEngramEntries=EngramClassName="EngramEntry_CT_BasicGrinder_C",EngramHidden=True,EngramPointsCost=0,EngramLevelRequirement=0,RemoveEngramPreReq=True)
 OverrideNamedEngramEntries=EngramClassName="EngramEntry_CT_Stove_C",EngramHidden=True,EngramPointsCost=0,EngramLevelRequirement=0,RemoveEngramPreReq=True)
-OverrideNamedEngramEntries=EngramClassName="EngramEntry_CT_Potion_Crafter_C",EngramHidden=False,EngramPointsCost=0,EngramLevelRequirement=1,RemoveEngramPreReq=True)
+OverrideNamedEngramEntries=EngramClassName="EngramEntry_CT_PotionCrafter_C",EngramHidden=False,EngramPointsCost=0,EngramLevelRequirement=1,RemoveEngramPreReq=True)
 ```
