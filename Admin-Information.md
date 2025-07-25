@@ -647,10 +647,11 @@ Add the following section to your GameUserSettings.ini the values shown are the 
   - 5 - 5x normal setting of berry harvesting and can provide up to 5x the normal amount of extra resources.
   - 10 - 10x normal setting of berry harvesting and can provide up to 10x the normal amount of extra resources. None of the Sickle options will affect fiber harvesting amounts at this time. 
   - Any number not listed above will result in the normal setting.
-- The GCM options enable the GCM (Creative Mode) Elixir, disabled by default. "GCMAllowed=true" to enable. Must be further enabled for PVP servers via "GCMPVP=true". GCMTime accepts a range of time in seconds between 60 (1 minute) and 1800 (30 minutes), defaults to 3 minutes.
-- The Flight options enable the Flight Elixir on PVP servers via "FlightPVP=true". FlightTime accepts a range of time in seconds between 10 and 180 (3 minutes), defaults to 1 minute. You cannot stop the flight naturally, gives you a parachute on end time to assist your descent.
+- The GCM options enable the GCM (Creative Mode) Elixir, disabled by default. "GCMAllowed=true" to enable. Must be further enabled for PVP servers via "GCMPVP=true". GCMTime accepts a range of time in seconds between 60 (1 minute) and 1800 (30 minutes), and defaults to 3 minutes.
+- The Flight options enable the Flight Elixir on PVP servers via "FlightPVP=true". FlightTime accepts a range of time in seconds between 10 and 180 (3 minutes), and defaults to 1 minute. You cannot stop the flight naturally, so this gives you a parachute at the end to assist your descent.
 - Super Taming Food is disabled by default but enabled by "SuperTamingAllowed=true", instantly tames dinos (craftable clone of Super Test Meat).
-- Basic and Advanced Grinder Percents change the amount of resources returned on grinding for each grinder. The Max Items changes the maximum amount of items to return for a single item. 
+- VaultMax is the number of item slots in the CT Vault. Value between 5 and 30000, default is 1000.
+- Basic and Advanced Grinder Percents change the amount of resources returned on grinding for each grinder (5.0-50.0 for Basic, default 15.0 and 30.0-100.0 for Advanced). The Max Items changes the maximum number of items to return for a single item (10-1000 for Basic, 250 default, and 150-10000 for Advanced, 2500 default).
  
 ```ini
 [ChetusTools] 
@@ -690,6 +691,7 @@ FlightPVP=false
 FlightTime=60.00
 GCMTime=180.00
 SuperTamingAllowed=false
+VaultMax=1000
 AdvancedGrinderPercent=50.0
 AdvancedGrinderMaxItems=2500
 BasicGrinderPercent=15.0
