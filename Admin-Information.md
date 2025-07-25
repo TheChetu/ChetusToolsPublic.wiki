@@ -650,7 +650,7 @@ Add the following section to your GameUserSettings.ini the values shown are the 
 - The GCM options enable the GCM (Creative Mode) Elixir, disabled by default. "GCMAllowed=true" to enable. Must be further enabled for PVP servers via "GCMPVP=true". GCMTime accepts a range of time in seconds between 60 (1 minute) and 1800 (30 minutes), defaults to 3 minutes.
 - The Flight options enable the Flight Elixir on PVP servers via "FlightPVP=true". FlightTime accepts a range of time in seconds between 10 and 180 (3 minutes), defaults to 1 minute. You cannot stop the flight naturally, gives you a parachute on end time to assist your descent.
 - Super Taming Food is disabled by default but enabled by "SuperTamingAllowed=true", instantly tames dinos (craftable clone of Super Test Meat).
- 
+- Basic and Advanced Grinder Percents change the amount of resources returned on grinding for each grinder. The Max Items changes the maximum amount of items to return for a single item. 
  
 ```ini
 [ChetusTools] 
@@ -690,6 +690,10 @@ FlightPVP=false
 FlightTime=60.00
 GCMTime=180.00
 SuperTamingAllowed=false
+AdvancedGrinderPercent=50.0
+AdvancedGrinderMaxItems=2500
+BasicGrinderPercent=15.0
+BasicGrinderMaxItems=250
 ```
 
 # Override Examples
