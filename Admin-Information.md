@@ -591,6 +591,7 @@ EngramEntry_CT_TekGen_C
 EngramEntry_CT_TekReplicator_C
 EngramEntry_CT_MetalVault_C
 EngramEntry_CT_IndustrialForge_C
+EngramEntry_CT_MapKeyStorage_C
 EngramEntry_CT_TekBarrier_C
 EngramEntry_CT_Stove_C
 EngramEntry_CT_AdvancedGrinder_C
