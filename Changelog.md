@@ -1,4 +1,31 @@
 # Current Version
+## Version 46 -- 2025/07/26
+- Added CT Tag to Level Up Counter
+- Changed Freezer to not allow cryopods, capture balls, or structures.
+- Added CT Potion Crafter
+   - This is for anyone who wants only the potions/elixirs and consumables from the mod. Please refer to the wiki for configuration options to streamline this process.
+- Added Basic and Advanced Grinders
+   - Basic returns 15% of materials and a maximum of 250 items per grinded item by default, configurable by INI.
+      - No fuel requirement.
+   - Advanced returns 50% of materials and a maximum of 2500 items per ground item by default, configurable by INI.
+      - Uses Gasoline or Power.
+- Added Quality/Rating to Dino Armor (allows use of Upgrade Station or similar tool to increase the armor rating, maximum armor of 500)
+- Admin Tek Shirt now causes Pegomastax, Ichthyornis, Thylacoleo, Purlovia, and Microraptors to ignore the player.
+- Added base vegetable seed crafts.
+- Added Stove
+   - Early cooking structure.
+   - Cheaper to make than the Industrial Grill.
+   - Uses Gas, Wood, Charcoal, or Power.
+   - Cooks meat very quickly.
+   - Increases the spoil time of meats to preserve them while cooking.
+- Added Reincarnater
+   - A structure that can reincarnate your dinos.
+   - To use, place your dino's Death Essence in the structure, hold the activate button to use the wheel and go to "Reincarnate Dino". Hold the wheel select over the dino you want to reincarnate until it turns green, and click to reincarnate it. Access the inventory, and there will be a Capture Ball with your revived dino in it. Release it and heal it back up. Dino starts at 1 HP because it was technically dead.
+   - 1 hour cooldown on resurrecting dinos.
+   - Can hold 10 essences at a time.
+   - Will prevent stored essences from expiring (10000x increased duration), in case you want to save your friend for later.
+
+# Previous Versions
 ## Version 45 -- 2025/07/22
 - Fixed Mutating Elixir, now gives notifications on the result of use. Only applies to the dino that consumes it rather than globally. This also means that any that have had it applied in the past will need to have it used on it again.
 - Updated Beer Barrel to give 3 beer per craft (3 hours).
@@ -28,7 +55,6 @@
   - No Element Requirement
   - Can rocket forward while flying/hovering.
 
-# Previous Versions
 ## Version 44 -- 2025/07/05
 - Fixed Magic Water Mushroom so that it does not require placement in water.
 - Added CT Fertilizer Quick Crafts. These require double the resources but can be crafted almost instantly!
