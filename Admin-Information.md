@@ -591,6 +591,12 @@ EngramEntry_CT_TekGen_C
 EngramEntry_CT_TekReplicator_C
 EngramEntry_CT_MetalVault_C
 EngramEntry_CT_IndustrialForge_C
+EngramEntry_CT_TekBarrier_C
+EngramEntry_CT_Stove_C
+EngramEntry_CT_AdvancedGrinder_C
+EngramEntry_CT_BasicGrinder_C
+EngramEntry_CT_Reincarnater_C
+EngramEntry_CT_PotionCrafter_C
 
 **Tools**
 EngramEntry_BonusHatchet_TheChetu_C
