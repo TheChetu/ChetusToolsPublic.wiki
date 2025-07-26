@@ -73,7 +73,6 @@ OverrideNamedEngramEntries=(EngramClassName="EngramEntry_CT_TranqArrow_20x_C",En
 OverrideNamedEngramEntries=(EngramClassName="EngramEntry_CT_TranqArrow_2x_C",EngramHidden=True,EngramPointsCost=0,EngramLevelRequirement=0,RemoveEngramPreReq=True)
 OverrideNamedEngramEntries=(EngramClassName="EngramEntry_CT_TranqArrow_4x_C",EngramHidden=True,EngramPointsCost=0,EngramLevelRequirement=0,RemoveEngramPreReq=True)
 OverrideNamedEngramEntries=(EngramClassName="EngramEntry_CT_TranqArrow_50x_C",EngramHidden=True,EngramPointsCost=0,EngramLevelRequirement=0,RemoveEngramPreReq=True)
-OverrideNamedEngramEntries=(EngramClassName="EngramEntry_CT_WakeUpElixir_C",EngramHidden=True,EngramPointsCost=0,EngramLevelRequirement=0,RemoveEngramPreReq=True)
 OverrideNamedEngramEntries=(EngramClassName="EngramEntry_SpoilandCrafter_TheChetu_C",EngramHidden=True,EngramPointsCost=0,EngramLevelRequirement=0,RemoveEngramPreReq=True)
 OverrideNamedEngramEntries=(EngramClassName="EngramEntry_CT_AdvancedGrinder_C",EngramHidden=True,EngramPointsCost=0,EngramLevelRequirement=0,RemoveEngramPreReq=True)
 OverrideNamedEngramEntries=(EngramClassName="EngramEntry_CT_BasicGrinder_C",EngramHidden=True,EngramPointsCost=0,EngramLevelRequirement=0,RemoveEngramPreReq=True)
