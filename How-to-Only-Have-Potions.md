@@ -78,5 +78,6 @@ OverrideNamedEngramEntries=(EngramClassName="EngramEntry_CT_AdvancedGrinder_C",E
 OverrideNamedEngramEntries=(EngramClassName="EngramEntry_CT_BasicGrinder_C",EngramHidden=True,EngramPointsCost=0,EngramLevelRequirement=0,RemoveEngramPreReq=True)
 OverrideNamedEngramEntries=(EngramClassName="EngramEntry_CT_Stove_C",EngramHidden=True,EngramPointsCost=0,EngramLevelRequirement=0,RemoveEngramPreReq=True)
 OverrideNamedEngramEntries=(EngramClassName="EngramEntry_CT_Reincarnater_C",EngramHidden=True,EngramPointsCost=0,EngramLevelRequirement=0,RemoveEngramPreReq=True)
+OverrideNamedEngramEntries=(EngramClassName="EngramEntry_CT_Cloner_C",EngramHidden=True,EngramPointsCost=0,EngramLevelRequirement=0,RemoveEngramPreReq=True)
 OverrideNamedEngramEntries=(EngramClassName="EngramEntry_CT_PotionCrafter_C",EngramHidden=False,EngramPointsCost=0,EngramLevelRequirement=1,RemoveEngramPreReq=True)
 ```
