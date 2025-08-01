@@ -1,4 +1,34 @@
 # Current Version
+## Version 47 -- 2025/07/31
+- New INI Option Added: GrinderReturnBlockedResources=false
+   - If set to true, the Advanced Grinder will give resources that are normally blocked, such as Element.
+- New Structure added CT Cloner. Works the same way as the reincarnater but requires a dino in a Capture Ball. 
+   - Costs Element to clone. Default cost is 1 element per dino level.
+   - Cloning cooldown is 24 hours.
+- New INI Option Added: CloningCostMultiplier=1.0
+   - Default cloning cost is 1 element per dino level; this can be a range of 0.0 to 100.0, if set to 0, cloning is free.
+- Small Name and bug fixes.
+- Dark Altar spoil time increase added to Map and Key Storage
+   - Can be disabled via INI Option AltarStorage=false, default is true.
+- Removed crafting sounds from Forge.
+- Removed running sounds from Tek Replicator and Grinder.
+- Updated Super Growth Formula to fully heal and give full food upon making an adult.
+- Fixed Rockarrot Seed Craft to use Rockarrot instead of Rockarrot Veggie instead of Seeds.
+- Added CT Steroids
+   - Gives Triple Damage for 2 minutes.
+   - Increases Movespeed.
+   - Increases Stamina Regen.
+   - Massively increases stamina consumption for 1 minute after.
+- Add small cactus harvesting to Sickle, yields the same as normal bushes.
+- Added Element Dust to Element craft, normal rates but skips the unstable part.
+- Prevented Pickup Relic from being put in the Freezer.
+- Added Automatic CT Super Fertilizer distribution to crop plots. On by default, can be turned off from the Radial Wheel.
+- Fixed MaxFruits INI options. Keep in mind when using this that the CT Crop Plot multiplies max fruits by 2x, and with the Bob's Tall Tales DLC there can be an extra 20% from using the shovel. So the formula is MaxFruits x 2.4 for the CT Crop Plot. This means that a max fruits of 300 yields 720, 200 yields 480, 100 yields 240, etc.
+- Added BeeHiveSlotCount INI option to increase the number of slots in the Bee Hive.
+- Enabled default locking on Crop Plot, Freezer, Stove, and Vault.
+- Added DisableDrawbacks INI option. If set to true, this will disable the debuff from the Super Stim and Steroids; false by default.
+
+# Previous Versions
 ## Version 46 -- 2025/07/26
 - Added CT Tag to Level Up Counter
 - Changed Freezer to not allow cryopods, capture balls, or structures.
@@ -25,7 +55,6 @@
    - Can hold 10 essences at a time.
    - Will prevent stored essences from expiring (10000x increased duration), in case you want to save your friend for later.
 
-# Previous Versions
 ## Version 45 -- 2025/07/22
 - Fixed Mutating Elixir, now gives notifications on the result of use. Only applies to the dino that consumes it rather than globally. This also means that any that have had it applied in the past will need to have it used on it again.
 - Updated Beer Barrel to give 3 beer per craft (3 hours).
