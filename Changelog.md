@@ -2,7 +2,7 @@
 ## Version 49 -- 2025/08/11
 - Enabled locking on Grinders, Forge, Cloner, Reincarnater, Capture Ball Storage, Replicator, and Magic Mushroom.
 - Enabled Automatic Crop Sorting via INI option AutomatedCropPlots=true. This is false by default.
-  - This will sort full crops into the CT Freezer for things that spoil and the CT Vault for things that don't spoil.
+  - This will sort crops into the CT Freezer for things that spoil and the CT Vault for things that don't spoil.
   - Can be toggled on/off per crop plot by radial wheel. Or in the Crop Plot Inventory.
   - Sorting happens when the crop plot has >200 "fruits", or >80% of its max fruits.
 - Added Radial Wheel option to enable/disable all crop sorting to the Spoil and Crafter. Only shows if Automated Crop Plots is enabled.
