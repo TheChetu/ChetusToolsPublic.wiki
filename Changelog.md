@@ -4,6 +4,7 @@
 - Enabled Automatic Crop Sorting via INI option AutomatedCropPlots=true. This is false by default.
   - This will sort full crops into the CT Freezer for things that spoil and the CT Vault for things that don't spoil.
   - Can be toggled on/off per crop plot by radial wheel. Or in the Crop Plot Inventory.
+  - Sorting happens when the crop plot has >200 "fruits", or >80% of its max fruits.
 - Added Radial Wheel option to enable/disable all crop sorting to the Spoil and Crafter. Only shows if Automated Crop Plots is enabled.
   - Toggle also shows in Spoil and Crafter Inventory.
 - Added Fertilizer sorting toggle in Spoil and Crafter Inventory.
