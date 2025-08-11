@@ -9,6 +9,9 @@
 - Added Fertilizer sorting toggle in Spoil and Crafter Inventory.
 
 # Previous Versions
+## Version 48 -- 2025/08/10
+- Unreleased test version. Minor bugs fixed in Version 49.
+
 ## Version 47 -- 2025/07/31
 - New INI Option Added: GrinderReturnBlockedResources=false
    - If set to true, the Advanced Grinder will give resources that are normally blocked, such as Element.
