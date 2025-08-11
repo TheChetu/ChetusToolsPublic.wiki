@@ -659,6 +659,9 @@ Add the following section to your GameUserSettings.ini the values shown are the 
 - Super Taming Food is disabled by default but enabled by "SuperTamingAllowed=true", instantly tames dinos (craftable clone of Super Test Meat).
 - VaultMax is the number of item slots in the CT Vault. Value between 5 and 30000, default is 1000.
 - Basic and Advanced Grinder Percents change the amount of resources returned on grinding for each grinder (5.0-50.0 for Basic, default 15.0 and 30.0-100.0 for Advanced). The Max Items changes the maximum number of items to return for a single resource for a single item (10-5000 for Basic, 250 default, and 150-50000 for Advanced, 2500 default).
+- Grinder return blocked resources "GrinderReturnBlockedResources=false", if set to true, then resources that are typically prevented from being returned by the grinder, such as Element, will be returned.
+- Automated Crop Plots "AutomatedCropPlots=false", if set to true, crop plots can be toggled to automatically sort crops into the CT Vault or CT Freezer. Things that spoil will automatically go to the Freezer, things that don't spoil will automatically go to the Vault.
+
  
 ```ini
 [ChetusTools] 
@@ -703,6 +706,8 @@ AdvancedGrinderPercent=50.0
 AdvancedGrinderMaxItems=2500
 BasicGrinderPercent=15.0
 BasicGrinderMaxItems=250
+GrinderReturnBlockedResources=false
+AutomatedCropPlots=false
 ```
 
 # Override Examples
