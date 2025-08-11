@@ -1,4 +1,14 @@
 # Current Version
+## Version 49 -- 2025/08/11
+- Enabled locking on Grinders, Forge, Cloner, Reincarnater, Capture Ball Storage, Replicator, and Magic Mushroom.
+- Enabled Automatic Crop Sorting via INI option AutomatedCropPlots=true. This is false by default.
+  - This will sort full crops into the CT Freezer for things that spoil and the CT Vault for things that don't spoil.
+  - Can be toggled on/off per crop plot by radial wheel. Or in the Crop Plot Inventory.
+- Added Radial Wheel option to enable/disable all crop sorting to the Spoil and Crafter. Only shows if Automated Crop Plots is enabled.
+  - Toggle also shows in Spoil and Crafter Inventory.
+- Added Fertilizer sorting toggle in Spoil and Crafter Inventory.
+
+# Previous Versions
 ## Version 47 -- 2025/07/31
 - New INI Option Added: GrinderReturnBlockedResources=false
    - If set to true, the Advanced Grinder will give resources that are normally blocked, such as Element.
@@ -28,7 +38,6 @@
 - Enabled default locking on Crop Plot, Freezer, Stove, and Vault.
 - Added DisableDrawbacks INI option. If set to true, this will disable the debuff from the Super Stim and Steroids; false by default.
 
-# Previous Versions
 ## Version 46 -- 2025/07/26
 - Added CT Tag to Level Up Counter
 - Changed Freezer to not allow cryopods, capture balls, or structures.
